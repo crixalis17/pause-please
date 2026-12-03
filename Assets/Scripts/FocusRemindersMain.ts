@@ -32,7 +32,6 @@ interface Choice<T> {
 const PRIORITIES: readonly TaskPriority[] = ["Low", "Normal", "High"];
 const ESTIMATES = [5, 10, 15, 30, 60];
 const TASK_ACTIONS: readonly TaskAction[] = ["Acknowledge", "Snooze", "Done"];
-const TITLE_SUGGESTIONS = ["Stretch notes", "Plan tomorrow", "Sort desk", "Write summary"];
 const MINUTES_PER_DAY = 24 * 60;
 const CLOSE_DEADLINE_SECONDS = 30 * 60;
 const LIST_COMPLETION_COOLDOWN_SECONDS = 0.35;
@@ -66,7 +65,6 @@ export class FocusRemindersMain extends BaseScriptComponent {
     private panel: Panel = "closed";
     private editorReturnPanel: Exclude<Panel, "editor"> = "closed";
     private phoneInUse = false;
-    private savedTasks = 0;
     private title = "";
     private deadlineIndex = DEFAULT_DEADLINE_INDEX;
     private priorityIndex = 1;
@@ -190,11 +188,6 @@ export class FocusRemindersMain extends BaseScriptComponent {
                 if (typeof value === "string") this.title = value.slice(0, MAX_TASK_TITLE_LENGTH);
                 this.editorError = "";
                 break;
-            case "suggest-title":
-                this.title = typeof value === "string" && value.trim() ?
-                    value.slice(0, MAX_TASK_TITLE_LENGTH) : TITLE_SUGGESTIONS[this.savedTasks % TITLE_SUGGESTIONS.length];
-                this.editorError = "";
-                break;
             case "deadline":
                 if (this.repeatsDaily) {
                     this.dailyTimeIndex = chooseIndex(this.dailyTimes, this.dailyTimeIndex, value);
@@ -236,7 +229,6 @@ export class FocusRemindersMain extends BaseScriptComponent {
             estimateSeconds: ESTIMATES[this.estimateIndex],
             daily,
         });
-        this.savedTasks++;
         this.panel = this.editorReturnPanel;
     }
 

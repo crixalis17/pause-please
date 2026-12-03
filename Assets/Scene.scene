@@ -1162,7 +1162,6 @@
   Children:
     - !<own> 3d1e1518-0cbe-41a0-b715-28a43b81ac6d
     - !<own> 44582322-5c78-48d0-9eff-eb147e61fdab
-    - !<own> 76b32e61-bd19-4949-aaba-7c0f438c31a6
     - !<own> f99fb272-db5e-47f8-8655-4581889a2133
     - !<own> 193dbae7-dfc8-404d-8f04-1b6a22bb253a
     - !<own> 99469842-f55a-449b-8255-32d326da4743
@@ -2464,21 +2463,6 @@
     []
   Components:
     - !<own> aac18bc8-7022-41c1-ab12-411ca46110fa
-- !<SceneObject/76b32e61-bd19-4949-aaba-7c0f438c31a6>
-  PrefabRemaps:
-    []
-  Name: Suggested Title
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    []
 - !<RenderMeshVisual/798f839e-15b5-47de-bb4e-bfd2a430f549>
   PrefabRemaps:
     []

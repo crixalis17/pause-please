@@ -46,6 +46,13 @@ type TextRole = "body" | "title" | "muted" | "accent" | "status"
 const PANEL_WIDTH = 25
 const CONTENT_WIDTH = 23.6
 const BUTTON_HEIGHT = 2.35
+const PREVIEW_KEY_HEIGHT = 1.45
+const PREVIEW_KEY_ROWS = ["1234567890", "qwertyuiop", "asdfghjkl", "zxcvbnm"]
+const PREVIEW_KEY_FADE_SECONDS = 0.24
+const PREVIEW_KEY_FLASH = new vec4(0.43, 0.70, 1, 0.84)
+const PREVIEW_CARET_BLINK_SECONDS = 0.5
+const TASK_TITLE_PLACEHOLDER = "Task title"
+const FOCUSED_EMPTY_TITLE = "\u00a0" // A blank glyph gives the caret a measurable insertion point.
 const LIST_GAP = 0.35
 const LIST_TOP_PADDING = 0.6
 const BACKLOG_GAP = 0.26
@@ -127,6 +134,15 @@ export class FocusRemindersUI extends BaseScriptComponent {
   private backlogPrevious: Control
   private backlogNext: Control
   private titleField: TextInputField
+  private previewKeyboard?: Surface
+  private previewCaret?: RoundedRectangle
+  private previewCaretNeedsLayout = false
+  private previewCaretLayoutDelay = 0
+  private previewCaretBlinkStart = 0
+  private previewKeyboardShift = false
+  private previewLetterKeys: {letter: string; control: Control}[] = []
+  private readonly previewKeyFlashes = new Map<RoundedRectangleVisual, {restingColor: vec4; startedAt: number}>()
+  private editorControls: SceneObject[] = []
   private deadline: Control
   private priority: Control
   private estimate: Control
@@ -215,6 +231,7 @@ export class FocusRemindersUI extends BaseScriptComponent {
 
   public setTaskEditor(view: TaskEditorView): void {
     if (this.editorOpen && !view.open) {
+      this.showPreviewKeyboard(false)
       this.titleField.editMode(false)
     }
     this.editorOpen = view.open
@@ -421,7 +438,7 @@ export class FocusRemindersUI extends BaseScriptComponent {
   }
 
   private buildEditor(host: SceneObject): void {
-    const editorHeight = 15.5
+    const editorHeight = 13
     this.editor = this.panel(host, editorHeight)
     this.glassPlate(host, editorHeight)
 
@@ -429,7 +446,7 @@ export class FocusRemindersUI extends BaseScriptComponent {
     const titleHost = this.child(host, "Task Title")
     this.titleField = titleHost.createComponent(TextInputField.getTypeName()) as TextInputField
     this.titleField.size = new vec3(CONTENT_WIDTH, BUTTON_HEIGHT, 1)
-    this.titleField.placeholderText = "Task title"
+    this.titleField.placeholderText = TASK_TITLE_PLACEHOLDER
     this.titleField.fontSize = 38
     this.titleField.actionSlot = "none"
     if (this.font) this.titleField.fontFamily = this.font
@@ -437,14 +454,24 @@ export class FocusRemindersUI extends BaseScriptComponent {
     this.titleField.onTextChanged.add((title) => {
       if (!this.settingTitle) this.updateTitleFromInput(title)
     })
-    if (global.deviceInfoSystem.isEditor()) {
+    const inPreview = global.deviceInfoSystem.isEditor()
+    if (inPreview) {
       const inputManager = TextInputComponentManager.getInstance()
       // Cancel the native request queued by UIKit before it takes Preview's hardware keys.
-      this.titleField.onTriggerUp.add(() => inputManager.cancelFocusRequest(this.titleField))
+      this.titleField.onTriggerUp.add(() => {
+        inputManager.cancelFocusRequest(this.titleField)
+        if (this.editorOpen) this.showPreviewKeyboard(true)
+      })
       this.createEvent("KeyPressEvent").bind((event) => this.onPreviewTitleKey(event))
+      const caretHost = this.add(this.titleField.textComponent.getSceneObject(), "Preview Title Caret")
+      const caret = caretHost.createComponent(RoundedRectangle.getTypeName()) as RoundedRectangle
+      caret.backgroundColor = PALETTE.text
+      caret.border = false
+      caretHost.enabled = false
+      this.previewCaret = caret
+      this.createEvent("LateUpdateEvent").bind(() => this.updatePreviewCaret())
     }
     this.cell(this.editor, titleHost, CONTENT_WIDTH, BUTTON_HEIGHT)
-    this.button(this.editor, this.child(host, "Suggested Title"), "Use suggested title", CONTENT_WIDTH, () => this.emit("suggest-title"))
 
     const schedule = this.row(this.editor, "Task Schedule", CONTENT_WIDTH, true)
     this.deadline = this.button(schedule, this.add(schedule.host, "Deadline"), "Deadline Now", 12.0, () => this.emit("deadline"))
@@ -458,15 +485,151 @@ export class FocusRemindersUI extends BaseScriptComponent {
     const actions = this.row(this.editor, "Task Editor Actions", CONTENT_WIDTH, true)
     this.button(actions, this.add(actions.host, "Back"), "Back", 8.5, () => this.emit("back"))
     this.button(actions, this.add(actions.host, "Save Task"), "Save task", 12.5, () => this.emit("save"), true)
+    if (inPreview) {
+      this.editorControls = [schedule.host, options.host, actions.host]
+      this.buildPreviewKeyboard()
+    }
+  }
+
+  private buildPreviewKeyboard(): void {
+    const gap = 0.16
+    const height = (PREVIEW_KEY_ROWS.length + 1) * PREVIEW_KEY_HEIGHT + PREVIEW_KEY_ROWS.length * gap
+    const host = this.add(this.editor.host, "Preview Keyboard")
+    const keyboard = this.layout(host, CONTENT_WIDTH, height, FlexDirection.Column, gap, FlexJustify.Center)
+    this.previewKeyboard = keyboard
+    this.cell(this.editor, host, CONTENT_WIDTH, height)
+
+    for (const [index, keys] of PREVIEW_KEY_ROWS.entries()) {
+      const row = this.row(keyboard, "Preview Keyboard Row " + (index + 1), CONTENT_WIDTH, false, PREVIEW_KEY_HEIGHT)
+      for (const key of keys) {
+        const isLetter = index > 0
+        const control = this.previewKey(row, key, 2, () => {
+          this.applyPreviewTitleKey(isLetter && this.previewKeyboardShift ? key.toUpperCase() : key)
+          if (isLetter && this.previewKeyboardShift) this.setPreviewKeyboardShift(false)
+        })
+        if (isLetter) this.previewLetterKeys.push({letter: key, control})
+      }
+    }
+
+    const actions = this.row(keyboard, "Preview Keyboard Actions", CONTENT_WIDTH, false, PREVIEW_KEY_HEIGHT)
+    this.previewKey(actions, "Shift", 3.4, () => this.setPreviewKeyboardShift(!this.previewKeyboardShift))
+    this.previewKey(actions, "-", 1.8, () => this.applyPreviewTitleKey("-"))
+    this.previewKey(actions, "Space", 6.8, () => this.applyPreviewTitleKey(" "))
+    this.previewKey(actions, "Delete", 4.2, () => this.applyPreviewTitleKey(null))
+    this.previewKey(actions, "Done", 3.6, () => this.showPreviewKeyboard(false), true)
+    this.createEvent("UpdateEvent").bind(() => this.fadePreviewKeys())
+    this.showPreviewKeyboard(false)
+  }
+
+  private previewKey(parent: Surface, name: string, width: number, action: () => void, primary = false): Control {
+    const restingColor = primary ? PALETTE.primary : PALETTE.quiet
+    const control = this.button(parent, this.add(parent.host, "Preview Key " + name), name, width, () => {
+      this.previewKeyFlashes.set(control.visual, {restingColor, startedAt: getTime()})
+      this.tintPreviewKey(control.visual, PREVIEW_KEY_FLASH)
+      action()
+    }, primary, 30, PREVIEW_KEY_HEIGHT)
+    const visual = control.visual
+    // The Preview cursor can remain over a key after release. Keep its resting style identical in every input state.
+    visual.hoveredBaseType = "Color"
+    visual.defaultBorderType = "Color"
+    visual.hoveredBorderType = "Color"
+    visual.borderDefaultColor = PALETTE.rim
+    visual.borderHoveredColor = PALETTE.rim
+    visual.borderTriggeredColor = PALETTE.rim
+    visual.hoveredBorderSize = visual.defaultBorderSize
+    visual.triggeredBorderSize = visual.defaultBorderSize
+    this.tintPreviewKey(visual, restingColor)
+    return control
+  }
+
+  private tintPreviewKey(visual: RoundedRectangleVisual, color: vec4): void {
+    visual.baseDefaultColor = color
+    visual.baseHoveredColor = color
+    visual.baseTriggeredColor = color
+  }
+
+  private fadePreviewKeys(): void {
+    const now = getTime()
+    for (const [visual, {restingColor, startedAt}] of this.previewKeyFlashes) {
+      const remaining = Math.max(0, 1 - (now - startedAt) / PREVIEW_KEY_FADE_SECONDS)
+      this.tintPreviewKey(visual, vec4.lerp(restingColor, PREVIEW_KEY_FLASH, remaining * remaining))
+      if (remaining === 0) this.previewKeyFlashes.delete(visual)
+    }
+  }
+
+  private showPreviewKeyboard(open: boolean): void {
+    if (!this.previewKeyboard) return
+    this.previewKeyboard.host.enabled = open
+    for (const control of this.editorControls) control.enabled = !open
+    this.titleField.placeholderText = open ? FOCUSED_EMPTY_TITLE : TASK_TITLE_PLACEHOLDER
+    if (open) this.resetPreviewCaret()
+    else if (this.previewCaret) this.previewCaret.getSceneObject().enabled = false
+    if (!open) this.setPreviewKeyboardShift(false)
+    this.editor.layout.refreshChildren()
+  }
+
+  private resetPreviewCaret(): void {
+    this.previewCaretNeedsLayout = true
+    // Clear removes its button and widens the text viewport in UIKit's batched layout pass.
+    this.previewCaretLayoutDelay = 2
+    this.previewCaretBlinkStart = getTime()
+  }
+
+  private updatePreviewCaret(): void {
+    const caret = this.previewCaret
+    if (!caret || !this.editorOpen || !this.previewKeyboard?.host.enabled) return
+    const host = caret.getSceneObject()
+    if (this.previewCaretNeedsLayout) {
+      if (this.previewCaretLayoutDelay > 0) {
+        this.previewCaretLayoutDelay--
+        host.enabled = false
+        return
+      }
+      const title = this.titleField.text
+      const text = this.titleField.textComponent
+      if (text.text !== (title || FOCUSED_EMPTY_TITLE)) return
+      let positions: CursorPosition[]
+      let height: number
+      try {
+        positions = text.getCursorPositions()
+        height = text.getCursorHeight()
+      } catch {
+        // UIKit may have already queried glyph geometry this frame.
+        return
+      }
+      const cursor = positions.find(({index}) => index === title.length) ?? positions[positions.length - 1]
+      if (!cursor || height <= 0) return
+      const offsets = text.getSceneObject().getComponent("ScreenTransform").offsets
+      // Cursor coordinates include the text box offsets. Remove them for a child of the text object.
+      const x = cursor.position.x - (offsets.left + offsets.right) / 2 + 0.05
+      const y = cursor.position.y - (offsets.top + offsets.bottom) / 2 + height * 0.25
+      caret.size = new vec2(0.08, height)
+      host.getTransform().setLocalPosition(new vec3(x, y, 0.008))
+      this.previewCaretNeedsLayout = false
+    }
+    const blinkPhase = Math.floor((getTime() - this.previewCaretBlinkStart) / PREVIEW_CARET_BLINK_SECONDS)
+    host.enabled = blinkPhase % 2 === 0
+  }
+
+  private setPreviewKeyboardShift(shifted: boolean): void {
+    if (this.previewKeyboardShift === shifted) return
+    this.previewKeyboardShift = shifted
+    for (const {letter, control} of this.previewLetterKeys) {
+      this.updateText(control.label, shifted ? letter.toUpperCase() : letter)
+    }
   }
 
   private onPreviewTitleKey(event: KeyPressEvent): void {
     // The interactive Preview can deliver hardware key events without a native text session.
     if (!this.editorOpen || event.modifiers.some((key) => key !== KeyModifiers.Shift)) return
-    const current = this.titleField.text
     const character = previewTitleCharacter(event.key, event.modifiers.includes(KeyModifiers.Shift))
     if (character === null && event.key !== Keys.Backspace) return
-    const title = event.key === Keys.Backspace ? Array.from(current).slice(0, -1).join("") : current + character
+    this.applyPreviewTitleKey(character)
+  }
+
+  private applyPreviewTitleKey(character: string | null): void {
+    const current = this.titleField.text
+    const title = character === null ? Array.from(current).slice(0, -1).join("") : current + character
     this.updateTitleFromInput(title)
   }
 
@@ -476,6 +639,7 @@ export class FocusRemindersUI extends BaseScriptComponent {
     if (this.titleField.text !== title) this.titleField.text = title
     if (title === this.lastTitle) return
     this.lastTitle = title
+    if (this.previewKeyboard?.host.enabled) this.resetPreviewCaret()
     this.emit("title", title)
   }
 

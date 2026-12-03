@@ -18,7 +18,7 @@ export class FocusSchedulingPriority extends Scenario {
 
     const preview = new FocusPreviewInteractor()
     await preview.pinch("New Task")
-    await preview.pinch("Suggested Title")
+    await preview.enterTaskTitle("Stretch notes")
     expectLabel("Deadline", "Deadline In 30 min")
     await preview.pinch("Priority")
     expectLabel("Priority", "Priority High")

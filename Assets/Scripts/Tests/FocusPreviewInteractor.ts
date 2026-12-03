@@ -61,11 +61,15 @@ export class FocusPreviewInteractor extends DefaultLeafInteractor {
     await sleep(70)
   }
 
-  async addDueTask(title: string, options: {high?: boolean; daily?: boolean} = {}): Promise<void> {
-    await this.pinch("New Task")
+  async enterTaskTitle(title: string): Promise<void> {
     const field = objectNamed("Task Title").getComponent(TextInputField.getTypeName()) as TextInputField
     field.text = title
     await sleep(80)
+  }
+
+  async addDueTask(title: string, options: {high?: boolean; daily?: boolean} = {}): Promise<void> {
+    await this.pinch("New Task")
+    await this.enterTaskTitle(title)
     if (options.daily) {
       await this.pinch("Daily")
       await this.pinch("Required")

@@ -1,7 +1,7 @@
 import {Scenario} from "Leaf.lspkg/Scenarios/scenario/Scenario"
 import {expect} from "Leaf.lspkg/Utils/common/Expect"
+import {Button} from "UIKit.lspkg/Scripts/Components/Button/Button"
 import {ElementContent} from "UIKit.lspkg/Scripts/Components/Content/ElementContent"
-import {TextInputField} from "UIKit.lspkg/Scripts/Components/TextInputField/TextInputField"
 import {canPinch, expectLabel, FocusPreviewInteractor, label, objectNamed, visible, waitFor} from "./FocusPreviewInteractor"
 
 @component
@@ -17,11 +17,38 @@ export class FocusTaskCreation extends Scenario {
     expectLabel("Backlog Heading", "Nothing scheduled")
     await preview.pinch("Close Tasks")
     await preview.pinch("New Task")
-    await preview.pinch("Suggested Title")
     expect(visible("Task Editor")).toBe(true)
-
-    const titleField = objectNamed("Task Title").getComponent(TextInputField.getTypeName()) as TextInputField
-    expect(titleField.text, "Title filled through the Preview suggestion control").toBe("Stretch notes")
+    const title = "Go 2"
+    if (global.deviceInfoSystem.isEditor()) {
+      expect(visible("Preview Keyboard")).toBe(false)
+      await preview.pinch("Task Title")
+      expect(visible("Preview Keyboard")).toBe(true)
+      const caret = objectNamed("Preview Title Caret")
+      const caretX = () => caret.getTransform().getLocalPosition().x
+      await waitFor("caret to appear in the empty title", () => caret.isEnabledInHierarchy, 1800)
+      const emptyCaretX = caretX()
+      await waitFor("caret to blink off", () => !caret.isEnabledInHierarchy, 1800)
+      await preview.pinch("Preview Key Shift")
+      const letterKey = objectNamed("Preview Key g").getComponent(Button.getTypeName()) as Button
+      const restingOpacity = letterKey.visual.baseDefaultColor.w
+      let pressedOpacity = restingOpacity
+      letterKey.onTriggerUp.add(() => { pressedOpacity = letterKey.visual.baseDefaultColor.w })
+      await preview.pinch("Preview Key g")
+      await waitFor("caret to follow the typed character", () => caretX() > emptyCaretX, 1000)
+      expect(pressedOpacity, "Key flashes on release").toBeGreaterThan(restingOpacity)
+      await waitFor("key highlight to fade", () => letterKey.visual.baseDefaultColor.w === restingOpacity, 1000)
+      expect(letterKey.visual.baseHoveredColor.w, "Hover does not retain the highlight").toBe(restingOpacity)
+      await preview.pinch("ClearButton")
+      await waitFor("Clear returns the caret to the start", () =>
+        caret.isEnabledInHierarchy && Math.abs(caretX() - emptyCaretX) < 0.05, 1000)
+      for (const key of ["Shift", "g", "o", "Space", "1", "Delete", "2", "Done"]) {
+        await preview.pinch("Preview Key " + key)
+      }
+      expect(visible("Preview Keyboard")).toBe(false)
+      expect(caret.isEnabledInHierarchy, "Done hides the caret").toBe(false)
+    } else {
+      await preview.enterTaskTitle(title)
+    }
     expectLabel("Deadline", "Deadline In 30 min")
     expect(statusColor("Deadline"), "A deadline within 30 minutes uses amber").toBe("amber")
     await preview.pinch("Deadline")
@@ -39,9 +66,9 @@ export class FocusTaskCreation extends Scenario {
     expect(visible("Task List")).toBe(true)
 
     const backlogNames = ["Backlog Task 1", "Backlog Task 2", "Backlog Task 3"]
-    expect(backlogNames.map(label).includes("Stretch notes"), "Future task stays out of Due").toBe(false)
+    expect(backlogNames.map(label).includes(title), "Future task stays out of Due").toBe(false)
     await preview.pinch("Upcoming Tasks Tab")
-    const savedIndex = backlogNames.map(label).indexOf("Stretch notes")
+    const savedIndex = backlogNames.map(label).indexOf(title)
     expect(savedIndex, "Saved task appears in Upcoming").toBeGreaterThan(-1)
     const detail = label("Backlog Detail " + (savedIndex + 1))
     expect(/^15 sec · Deadline \d\d:\d\d$/.test(detail), `Saved task details: ${detail}`).toBe(true)
@@ -58,11 +85,11 @@ export class FocusTaskCreation extends Scenario {
 
     await preview.pinch("Tasks")
     await preview.pinch("Upcoming Tasks Tab")
-    const doneIndex = backlogNames.map(label).indexOf("Stretch notes")
+    const doneIndex = backlogNames.map(label).indexOf(title)
     expect(doneIndex, "Future task is selectable for completion").toBeGreaterThan(-1)
     await preview.pinch("Backlog Done " + (doneIndex + 1))
     expect(visible("Task List"), "Completing a task keeps Tasks open").toBe(true)
-    expect(backlogNames.map(label).includes("Stretch notes"), "Completed future task leaves Upcoming").toBe(false)
+    expect(backlogNames.map(label).includes(title), "Completed future task leaves Upcoming").toBe(false)
     await preview.pinch("Due Tasks Tab")
     expect(backlogNames.map(label).includes("Review notes"), "Completing one row leaves other tasks available").toBe(true)
     expectLabel("Backlog 1 Deadline Status", "Due now")
