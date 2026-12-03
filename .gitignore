@@ -29,3 +29,8 @@ leaf_plugin_settings.json
 /.virtual-scene.json
 *.esproj.*.lock
 *.pem
+
+# Local Devpost drafts and recording
+/devpost-submission.md
+/devpost/submission.md
+/devpost/focus-reminders-video-demo.mp4
