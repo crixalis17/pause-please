@@ -1,0 +1,190 @@
+- !<AssetImportMetadata/1b14d0b3-428e-48ed-8290-02556d45e39e>
+  ImportedAssetIds:
+    .hidden/Oat upholstery: !<reference> c6e09d33-c875-415f-bab2-b3140f783569
+    26ba073d67b9d0dd: !<reference> 8c47e074-3fa5-4bc5-9840-168043b21f52
+    88ab437fd121cc69: !<reference> 3debe935-a246-438f-b69f-e99f71fc57b0
+    9b4efc62b0276165: !<reference> 420ead92-59c0-48b7-9263-c9c967ab1d7a
+    9f267070c7f34649: !<reference> 10dd8985-0c48-4ed5-a84a-1dee7e7eea62
+    Materials/Oat upholstery: !<reference> 9f3ec3f0-4c0c-4bd2-9143-12fee56ab27b
+    Materials/Oat upholstery|Oat upholstery|GraphPassInfo: !<reference> f5ac4a8d-b003-4ca9-b84e-38aca36105af
+    Materials/Walnut frame: !<reference> 9c695343-d998-4078-8de8-90845459f6b4
+    Materials/Walnut frame|Walnut frame|GraphPassInfo: !<reference> 690723fe-9b7b-4b4b-a896-fca8d58f3666
+    Meshes/Chair frame: !<reference> c64892e4-1e2b-4ec3-b4ca-0715e289eb8d
+    Meshes/Upholstered seat and back: !<reference> 57af99b7-b3e3-437c-9cbc-4430cd340c5b
+    Scene: !<reference> dd4a2ce5-6b89-451a-89af-fedfc703d162
+    Textures/Walnut grain: !<reference> e01cb132-436f-4dd6-a43a-ddf00b206f08
+    a1389e024d93e30b: !<reference> a25ae3d4-4efe-4ace-bd8f-5805610a566c
+    bfa47bc66012982a: !<reference> 29dce030-09e2-4299-923e-67cca9e952c3
+    dbaab793e996e9e4: !<reference> 37995e3c-bc19-46fb-a4e9-55f8ea0deda3
+    e366482ce4bc3f1d: !<reference> 2b647603-e4f7-46b8-b45d-8881bf579fe7
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> dd4a2ce5-6b89-451a-89af-fedfc703d162
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 0de9bc07-9749-44de-aa4e-a9703493f0c6
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<ObjectPrefabAssetData/0de9bc07-9749-44de-aa4e-a9703493f0c6>
+  Prototype: !<ObjectOwner/000b96c6-9908-4802-94b1-5245252fe51d>
+    PackagePath: ""
+    objects:
+      - !<own> 8c47e074-3fa5-4bc5-67bf-e97fbc4de0ad
+- !<RenderMeshVisual/10dd8985-0c48-4ed5-57b5-e2118181159d>
+  PrefabRemaps:
+    []
+  Name: Chair frame
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9c695343-d998-4078-8de8-90845459f6b4
+  Mesh: !<reference> c64892e4-1e2b-4ec3-b4ca-0715e289eb8d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/29dce030-09e2-4299-6dc1-98335616ad3c>
+  PrefabRemaps:
+    []
+  Name: Chair frame
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 10dd8985-0c48-4ed5-57b5-e2118181159d
+- !<SceneObject/2b647603-e4f7-46b8-4ba2-777e40a86018>
+  PrefabRemaps:
+    []
+  Name: Desk Chair
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 29dce030-09e2-4299-6dc1-98335616ad3c
+    - !<own> 37995e3c-bc19-46fb-5b16-aa0715f2125c
+  Components:
+    []
+- !<SceneObject/37995e3c-bc19-46fb-5b16-aa0715f2125c>
+  PrefabRemaps:
+    []
+  Name: Upholstered seat and back
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 420ead92-59c0-48b7-6d9c-36369854e285
+- !<SceneObject/3debe935-a246-438f-4960-16608e03a84f>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a25ae3d4-4efe-4ace-4270-a7fa9ef5a993
+  Components:
+    []
+- !<RenderMeshVisual/420ead92-59c0-48b7-6d9c-36369854e285>
+  PrefabRemaps:
+    []
+  Name: Upholstered seat and back
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9f3ec3f0-4c0c-4bd2-9143-12fee56ab27b
+  Mesh: !<reference> 57af99b7-b3e3-437c-9cbc-4430cd340c5b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8c47e074-3fa5-4bc5-67bf-e97fbc4de0ad>
+  PrefabRemaps:
+    []
+  Name: Desk Chair
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3debe935-a246-438f-4960-16608e03a84f
+  Components:
+    []
+- !<SceneObject/a25ae3d4-4efe-4ace-4270-a7fa9ef5a993>
+  PrefabRemaps:
+    []
+  Name: Desk Chair
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2b647603-e4f7-46b8-4ba2-777e40a86018
+  Components:
+    []

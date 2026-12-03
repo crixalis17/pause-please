@@ -1,0 +1,10 @@
+PhoneDetector.onnx is adapted from the YOLOX-Nano release by Megvii BaseDetection.
+https://github.com/Megvii-BaseDetection/YOLOX/tree/0.1.1rc0
+The adapted model keeps the cell-phone class, exposes the three detection heads
+as separate outputs for SnapML, and folds the BGR-to-RGB conversion into its
+first convolution. The source project uses the Apache License, Version 2.0.
+
+ScrollingDemo.mp4 is adapted from footage by Quách Hải Thọ on Pexels.
+https://www.pexels.com/video/person-scrolling-her-smartphone-3851938/
+The copy in this project is trimmed, resized, and silent.
+https://www.pexels.com/license/

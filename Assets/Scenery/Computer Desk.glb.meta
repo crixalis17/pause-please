@@ -1,0 +1,414 @@
+- !<AssetImportMetadata/0d045ad4-0c11-4cac-aab8-be8400c0362d>
+  ImportedAssetIds:
+    .hidden/Keyboard caps: !<reference> f4016e19-fd38-409b-9e76-669958d90829
+    17b4adac9b502a43: !<reference> cd44b906-ebda-4b48-a51e-940e7be0ac80
+    24570a90f0689c69: !<reference> 52db3fe8-fa87-414c-8821-1339461153e5
+    26ba073d67b9d0dd: !<reference> cbc67d0b-1fd7-4c9e-b72e-934701081b69
+    46f7aa71d15a38dc: !<reference> 34c0490e-4454-42ec-b4e4-078c9588989e
+    48a3497c6feeec0c: !<reference> 87878b6d-9ed1-42e4-a46a-d65dd9fff268
+    54187aa61ef8d540: !<reference> ef1d7c13-cb6e-4a91-b8cf-cadb55e6642c
+    5bfeb529c4a3945c: !<reference> d5030bbb-e1ef-4a9f-a268-d3cb05842ab1
+    7129a3783e8b07b3: !<reference> 8585d1c9-4a4f-432f-ab12-807f18b0e024
+    79a2806bb6c3a1b8: !<reference> 6c197bc6-93f7-482a-b096-df428123977e
+    88ab437fd121cc69: !<reference> 9b7a9b8c-842f-415a-a397-22c18b2b73ca
+    9328c0bc362c0b48: !<reference> 10dae407-867d-4390-ae1f-674c8ac5e3f1
+    9a8bc19aedb304e3: !<reference> ff56808c-d372-48ba-a366-71aad465acdc
+    Materials/Keyboard caps: !<reference> fcad4e36-ddd9-442e-8d09-546d20cd6c04
+    Materials/Keyboard caps|Keyboard caps|GraphPassInfo: !<reference> f0c2d17b-b5e1-46fd-8b28-bbd738abdbd2
+    Materials/Monitor graphite: !<reference> 81e4fb6b-ccde-44d2-91a9-02b74ed04a63
+    Materials/Monitor graphite|Monitor graphite|GraphPassInfo: !<reference> 6e80a37d-391d-4c47-9dc5-e426f5545b36
+    Materials/Oiled walnut: !<reference> f0995080-e3ca-486f-a367-2aa7713b0d2b
+    Materials/Oiled walnut|Oiled walnut|GraphPassInfo: !<reference> fcabbc98-1e6f-47b5-b537-44d6a14fe39f
+    Materials/Powder coated graphite: !<reference> 8b776fbd-6eee-427d-ac1d-c19219e97d9c
+    Materials/Powder coated graphite|Powder coated graphite|GraphPassInfo: !<reference> b99721bd-2426-4704-b556-3a3eab23f67f
+    Materials/Satin hardware: !<reference> 48c0191f-23c0-4c5d-be8d-141a9e37a8bb
+    Materials/Satin hardware|Satin hardware|GraphPassInfo: !<reference> af49e9bd-3ee4-4d97-add5-07adbe050db2
+    Materials/Sleeping blue display: !<reference> 1e4f6697-954f-4837-812d-fac9835ea702
+    Materials/Sleeping blue display|Sleeping blue display|GraphPassInfo: !<reference> 0f4bf27e-1635-4243-ac70-807bbcf26919
+    Meshes/Graphite desk frame: !<reference> 740f7ffb-c35f-4ae6-a22d-59133fa6148c
+    Meshes/Keyboard and mouse: !<reference> 628ea9f3-8468-4c45-bd47-2669b9b81f83
+    Meshes/Keyboard and mouse1: !<reference> 51ccfd0a-bca8-49eb-aa82-2d25c34ac9e0
+    Meshes/Keyboard and mouse2: !<reference> 9c4c45c9-2225-476a-ab11-b509e2aa1414
+    Meshes/Monitor and stand: !<reference> 2bd49dd3-e09d-44aa-8d2e-8deee3483e3e
+    Meshes/Monitor and stand1: !<reference> 29e8bab8-814e-4c7f-b778-a297187d8ad4
+    Meshes/Monitor and stand2: !<reference> e7adbc68-235f-4202-8a18-4ad2cebc1b0d
+    Meshes/Monitor and stand3: !<reference> 1792207f-28d2-4fd8-a3ab-886af5b9fcd9
+    Meshes/Walnut desktop and drawer: !<reference> 112eb096-0da3-4f3a-8fef-aec71a2eca0a
+    Meshes/Walnut desktop and drawer1: !<reference> 05a4e85b-8222-4507-817c-4b0c96a2c8d4
+    Scene: !<reference> 95e67ea5-5f46-4515-b475-09252e7262b7
+    Textures/Walnut grain: !<reference> 737411fd-6dce-47a1-a5d5-ebefc4538607
+    a57af7d9f7c11439: !<reference> 6281dbdc-6ebe-4abb-b0e8-d4138dfa7faa
+    b2b0c1d01c003f48: !<reference> 959575a4-1bb3-493e-977d-db108e5da3fa
+    cfa9a9c78faf51e0: !<reference> acb02e30-8400-43ca-b161-88d2827ae8ca
+    d3b36b2521e57848: !<reference> f3aca4fc-3769-42a3-92a7-5534e769e223
+    f41a9e18563844ce: !<reference> 91907d5b-4b8e-4e63-a2ce-747274731045
+    ff8f374108948705: !<reference> 3cd21257-1865-4b88-a4cb-b3c78964fcae
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 95e67ea5-5f46-4515-b475-09252e7262b7
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 4fc4783f-1465-4961-b4af-bba36d9fad9a
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/10dae407-867d-4390-51e0-98b3753a1c0e>
+  PrefabRemaps:
+    []
+  Name: Computer Desk
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ef1d7c13-cb6e-4a91-4730-3524aa199bd3
+    - !<own> ff56808c-d372-48ba-5c99-8e552b9a5323
+    - !<own> d5030bbb-e1ef-4a9f-5d97-2c34fa7bd54e
+    - !<own> 52db3fe8-fa87-414c-77de-ecc6b9eeac1a
+  Components:
+    []
+- !<RenderMeshVisual/34c0490e-4454-42ec-4b1b-f8736a776761>
+  PrefabRemaps:
+    []
+  Name: Monitor and stand
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8b776fbd-6eee-427d-ac1d-c19219e97d9c
+  Mesh: !<reference> 2bd49dd3-e09d-44aa-8d2e-8deee3483e3e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/3cd21257-1865-4b88-5b34-4c38769b0351>
+  PrefabRemaps:
+    []
+  Name: Keyboard and mouse
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fcad4e36-ddd9-442e-8d09-546d20cd6c04
+  Mesh: !<reference> 9c4c45c9-2225-476a-ab11-b509e2aa1414
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/4fc4783f-1465-4961-b4af-bba36d9fad9a>
+  Prototype: !<ObjectOwner/6795f2ae-820a-4dc1-a6eb-53537639a6c5>
+    PackagePath: ""
+    objects:
+      - !<own> cbc67d0b-1fd7-4c9e-48d1-6cb8fef7e496
+- !<SceneObject/52db3fe8-fa87-414c-77de-ecc6b9eeac1a>
+  PrefabRemaps:
+    []
+  Name: Keyboard and mouse
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> cd44b906-ebda-4b48-5ae1-6bf1841f537f
+    - !<own> acb02e30-8400-43ca-4e9e-772d7d851735
+    - !<own> 3cd21257-1865-4b88-5b34-4c38769b0351
+- !<RenderMeshVisual/6281dbdc-6ebe-4abb-4f17-2bec72058055>
+  PrefabRemaps:
+    []
+  Name: Monitor and stand
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 48c0191f-23c0-4c5d-be8d-141a9e37a8bb
+  Mesh: !<reference> 1792207f-28d2-4fd8-a3ab-886af5b9fcd9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/6c197bc6-93f7-482a-4f69-20bd7edc6881>
+  PrefabRemaps:
+    []
+  Name: Monitor and stand
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 81e4fb6b-ccde-44d2-91a9-02b74ed04a63
+  Mesh: !<reference> 29e8bab8-814e-4c7f-b778-a297187d8ad4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8585d1c9-4a4f-432f-54ed-7f80e74f1fdb>
+  PrefabRemaps:
+    []
+  Name: Computer Desk
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 10dae407-867d-4390-51e0-98b3753a1c0e
+  Components:
+    []
+- !<RenderMeshVisual/87878b6d-9ed1-42e4-5b95-29a226000d97>
+  PrefabRemaps:
+    []
+  Name: Monitor and stand
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1e4f6697-954f-4837-812d-fac9835ea702
+  Mesh: !<reference> e7adbc68-235f-4202-8a18-4ad2cebc1b0d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/91907d5b-4b8e-4e63-5d31-8b8d8b8cefba>
+  PrefabRemaps:
+    []
+  Name: Graphite desk frame
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8b776fbd-6eee-427d-ac1d-c19219e97d9c
+  Mesh: !<reference> 740f7ffb-c35f-4ae6-a22d-59133fa6148c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/959575a4-1bb3-493e-6882-24ef71a25c05>
+  PrefabRemaps:
+    []
+  Name: Walnut desktop and drawer
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f0995080-e3ca-486f-a367-2aa7713b0d2b
+  Mesh: !<reference> 112eb096-0da3-4f3a-8fef-aec71a2eca0a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9b7a9b8c-842f-415a-5c68-dd3e74d48c35>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8585d1c9-4a4f-432f-54ed-7f80e74f1fdb
+  Components:
+    []
+- !<RenderMeshVisual/acb02e30-8400-43ca-4e9e-772d7d851735>
+  PrefabRemaps:
+    []
+  Name: Keyboard and mouse
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8b776fbd-6eee-427d-ac1d-c19219e97d9c
+  Mesh: !<reference> 51ccfd0a-bca8-49eb-aa82-2d25c34ac9e0
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/cbc67d0b-1fd7-4c9e-48d1-6cb8fef7e496>
+  PrefabRemaps:
+    []
+  Name: Computer Desk
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9b7a9b8c-842f-415a-5c68-dd3e74d48c35
+  Components:
+    []
+- !<RenderMeshVisual/cd44b906-ebda-4b48-5ae1-6bf1841f537f>
+  PrefabRemaps:
+    []
+  Name: Keyboard and mouse
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 81e4fb6b-ccde-44d2-91a9-02b74ed04a63
+  Mesh: !<reference> 628ea9f3-8468-4c45-bd47-2669b9b81f83
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d5030bbb-e1ef-4a9f-5d97-2c34fa7bd54e>
+  PrefabRemaps:
+    []
+  Name: Monitor and stand
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 34c0490e-4454-42ec-4b1b-f8736a776761
+    - !<own> 6c197bc6-93f7-482a-4f69-20bd7edc6881
+    - !<own> 87878b6d-9ed1-42e4-5b95-29a226000d97
+    - !<own> 6281dbdc-6ebe-4abb-4f17-2bec72058055
+- !<SceneObject/ef1d7c13-cb6e-4a91-4730-3524aa199bd3>
+  PrefabRemaps:
+    []
+  Name: Walnut desktop and drawer
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 959575a4-1bb3-493e-6882-24ef71a25c05
+    - !<own> f3aca4fc-3769-42a3-6d58-aacb18961ddc
+- !<RenderMeshVisual/f3aca4fc-3769-42a3-6d58-aacb18961ddc>
+  PrefabRemaps:
+    []
+  Name: Walnut desktop and drawer
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 48c0191f-23c0-4c5d-be8d-141a9e37a8bb
+  Mesh: !<reference> 05a4e85b-8222-4507-817c-4b0c96a2c8d4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/ff56808c-d372-48ba-5c99-8e552b9a5323>
+  PrefabRemaps:
+    []
+  Name: Graphite desk frame
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 91907d5b-4b8e-4e63-5d31-8b8d8b8cefba

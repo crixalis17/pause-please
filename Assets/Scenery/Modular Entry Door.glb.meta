@@ -1,0 +1,577 @@
+- !<AssetImportMetadata/0723038c-dc07-42a3-b61d-e8e7547e48f9>
+  ImportedAssetIds:
+    .hidden/Dark walnut slats: !<reference> e6beb4b6-6ebf-4d77-8712-baffb56afbd8
+    0548861a61ae948c: !<reference> 36bf32bd-bd8c-4ab2-977f-687d96e6914b
+    0b0cc01d2c25353d: !<reference> f7fb669d-3666-4e35-a491-8720dc6ef937
+    14ce4c3ae65cd1e6: !<reference> 1099c0d9-ed2f-425c-a5d3-21c6a807abcd
+    26ba073d67b9d0dd: !<reference> 2a7ed885-ed4c-497e-ace4-92b0f903f59c
+    5b1e4458904f7787: !<reference> 3fa89085-43c0-432e-99c7-cd70171c8b2b
+    6b036f517447ef8e: !<reference> 6f50bbc5-f441-4d91-b40a-4eb5038d8c22
+    820974cbc76d3e94: !<reference> bfe68b87-3e69-4500-acf9-1f530f14b930
+    88ab437fd121cc69: !<reference> 49219108-ed67-4c0b-882c-0808f9ea2204
+    934474c9e53cade5: !<reference> 25f479d0-577a-4a6e-adc2-4ce3499ec694
+    9705597e3f9ad908: !<reference> 6379f98b-a1e2-4a9d-acd3-6062793c3b9f
+    986e3fc798831e36: !<reference> ad839dfe-aedf-4418-a234-1824f6bc72c0
+    98b38cf0edf1cece: !<reference> 7232e1e7-65af-4299-9ac3-0d9b9b9bc7cd
+    Materials/Dark walnut slats: !<reference> 65bc6e41-e8d5-4a4b-8115-b7973b8f42ad
+    Materials/Dark walnut slats|Dark walnut slats|GraphPassInfo: !<reference> 63965a15-82ef-4cfc-81ab-7fba086f1a3e
+    Materials/Matte graphite frame: !<reference> 85d868f8-633f-4333-a640-fb2649a848f6
+    Materials/Matte graphite frame|Matte graphite frame|GraphPassInfo: !<reference> f7d38cb6-0200-4438-97bd-416ffed4b76d
+    Materials/Natural walnut: !<reference> 2e26c973-adef-438d-a9f9-538e49e5bcd1
+    Materials/Natural walnut|Natural walnut|GraphPassInfo: !<reference> c32743c7-f8f6-4ec7-9820-fe5de0981f61
+    Materials/Recessed shadow seal: !<reference> 785a36fd-55e2-4af9-8620-b0e6d4d6225a
+    Materials/Recessed shadow seal|Recessed shadow seal|GraphPassInfo: !<reference> 75b3a858-3aa6-43c3-a238-68f8e8b11f6c
+    Materials/Satin graphite hardware: !<reference> d8a9bba5-a283-4634-84d8-191f403f2335
+    Materials/Satin graphite hardware|Satin graphite hardware|GraphPassInfo: !<reference> 66fc3ea9-4065-4b87-9f8f-d35615e2bba1
+    Meshes/Concealed hinge covers: !<reference> 457e5448-7583-4580-b46c-1365393e66e1
+    Meshes/Lever handle and backplate: !<reference> e16b14d4-bb81-4503-b89a-5fd3472520db
+    Meshes/Lever handle and backplate1: !<reference> a96f64cf-bffa-46e3-86cf-77a6448ff250
+    Meshes/Low-profile threshold: !<reference> 417f157d-20d0-452e-80fe-122c8ef4b4e0
+    Meshes/Modular frame header: !<reference> 21dc47ee-cd54-4760-853f-91a000530c24
+    Meshes/Modular frame header1: !<reference> d42b0ffb-0abb-4d82-99e9-0fa322dcd1f7
+    Meshes/Modular jamb left: !<reference> 4b50d07c-1d5f-4a97-b68c-3af07f6329fa
+    Meshes/Modular jamb left1: !<reference> fa5e88f6-4701-47ba-894a-b21a3779a809
+    Meshes/Modular jamb right: !<reference> 3a4d48d7-124b-4584-af3f-281f391055f4
+    Meshes/Modular jamb right1: !<reference> 1f6fd6a6-84cc-4f75-ad62-a0b4df3fcacf
+    Meshes/Recess behind door leaf: !<reference> 21e0debf-9219-47e9-90c5-3a08b59afb93
+    Meshes/Vertical fluted insert: !<reference> e4be3872-3e80-4050-a28b-cdfe76f1d81d
+    Meshes/Walnut door leaf: !<reference> 40798a5a-f7be-4da9-8ee7-c5fe9aac9d99
+    Scene: !<reference> bb58b648-4a0f-4ad7-9e77-cb096f1f3133
+    Textures/Walnut grain: !<reference> f272679a-39ba-496d-8490-889c82d6812e
+    aa24b99a328628c6: !<reference> d41f9ae3-6119-4458-b791-22a1334a7480
+    ab59c422c421ad8d: !<reference> e6f5e131-4c16-45ff-8f15-0007544161c6
+    af7b1f4b1ddee3bd: !<reference> 6ff8effe-ee1c-49bc-93e3-88a17499d1a6
+    b2b9bad43dea7f84: !<reference> a28d49c8-95fb-47fb-8949-7347a9a90d76
+    b9801e372b4ca70d: !<reference> 7f07be22-d70b-40f1-acfc-2f7606b7bbca
+    bc033d9f4f77ded5: !<reference> 79b002dc-66ca-42ae-a5f1-66f98de3dbf2
+    bd4e0c57e4541458: !<reference> 6ca4a192-5980-4a1a-92e1-dfe3046fd690
+    d856924597fe09bf: !<reference> 67bd5593-0d87-48ef-b180-cba08cefbf07
+    dfbc1ba5e7b8d961: !<reference> baf9df60-bd6a-434f-aafb-339d4f0e1a91
+    ef6201b81736074a: !<reference> e99ef18b-1ee3-4358-8bcc-9909b6d06a83
+    f01cb64348d04575: !<reference> 63134bda-60e2-4ac4-a3a8-e4a8813dbc16
+    f222b4f51245537d: !<reference> 3b6c4f93-4b0f-4416-9ea4-f657edd36d1e
+    f2408f123b577fa5: !<reference> 3d323482-7c13-47f5-9c14-c92ed0946028
+    f8ce22afc7fd6128: !<reference> c4db27e5-2ce5-406b-80a5-7f6137c7e3c4
+    fa0c05d66d760e85: !<reference> 1dae023a-a02e-4164-8197-b59a56b66763
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> bb58b648-4a0f-4ad7-9e77-cb096f1f3133
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> a279a9ac-a89c-4ef6-a8e3-47717374e371
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/1099c0d9-ed2f-425c-5a2c-de3957f85432>
+  PrefabRemaps:
+    []
+  Name: Walnut door leaf
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 25f479d0-577a-4a6e-523d-b31cb661396b
+- !<SceneObject/1dae023a-a02e-4164-7e68-4a65a949989c>
+  PrefabRemaps:
+    []
+  Name: Door Leaf Hinge Pivot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.436000, y: 0.000000, z: -0.045000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1099c0d9-ed2f-425c-5a2c-de3957f85432
+    - !<own> 63134bda-60e2-4ac4-5c57-1b577ec243e9
+    - !<own> e6f5e131-4c16-45ff-70ea-fff8abbe9e39
+    - !<own> 6ff8effe-ee1c-49bc-6c1c-775e8b662e59
+  Components:
+    []
+- !<RenderMeshVisual/25f479d0-577a-4a6e-523d-b31cb661396b>
+  PrefabRemaps:
+    []
+  Name: Walnut door leaf
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2e26c973-adef-438d-a9f9-538e49e5bcd1
+  Mesh: !<reference> 40798a5a-f7be-4da9-8ee7-c5fe9aac9d99
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/2a7ed885-ed4c-497e-531b-6d4f06fc0a63>
+  PrefabRemaps:
+    []
+  Name: Modular Entry Door
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 49219108-ed67-4c0b-77d3-f7f70615ddfb
+  Components:
+    []
+- !<SceneObject/36bf32bd-bd8c-4ab2-6880-978269196eb4>
+  PrefabRemaps:
+    []
+  Name: Modular Entry Door
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6379f98b-a1e2-4a9d-532c-9f9d86c3c460
+  Components:
+    []
+- !<SceneObject/3b6c4f93-4b0f-4416-615b-09a8122c92e1>
+  PrefabRemaps:
+    []
+  Name: Low-profile threshold
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> baf9df60-bd6a-434f-5504-cc62b0f1e56e
+- !<RenderMeshVisual/3d323482-7c13-47f5-63eb-36d12f6b9fd7>
+  PrefabRemaps:
+    []
+  Name: Lever handle and backplate
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 85d868f8-633f-4333-a640-fb2649a848f6
+  Mesh: !<reference> e16b14d4-bb81-4503-b89a-5fd3472520db
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/3fa89085-43c0-432e-6638-328fe8e374d4>
+  PrefabRemaps:
+    []
+  Name: Recess behind door leaf
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6ca4a192-5980-4a1a-6d1e-201cfb90296f
+- !<SceneObject/49219108-ed67-4c0b-77d3-f7f70615ddfb>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 36bf32bd-bd8c-4ab2-6880-978269196eb4
+  Components:
+    []
+- !<SceneObject/63134bda-60e2-4ac4-5c57-1b577ec243e9>
+  PrefabRemaps:
+    []
+  Name: Vertical fluted insert
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7232e1e7-65af-4299-653c-f26464643832
+- !<SceneObject/6379f98b-a1e2-4a9d-532c-9f9d86c3c460>
+  PrefabRemaps:
+    []
+  Name: Modular Entry Door
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7f07be22-d70b-40f1-5303-d089f9484435
+    - !<own> 79b002dc-66ca-42ae-5a0e-9906721c240d
+    - !<own> ad839dfe-aedf-4418-5dcb-e7db09438d3f
+    - !<own> 3b6c4f93-4b0f-4416-615b-09a8122c92e1
+    - !<own> 3fa89085-43c0-432e-6638-328fe8e374d4
+    - !<own> 1dae023a-a02e-4164-7e68-4a65a949989c
+  Components:
+    []
+- !<RenderMeshVisual/67bd5593-0d87-48ef-4e7f-345f731040f8>
+  PrefabRemaps:
+    []
+  Name: Modular frame header
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 785a36fd-55e2-4af9-8620-b0e6d4d6225a
+  Mesh: !<reference> d42b0ffb-0abb-4d82-99e9-0fa322dcd1f7
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/6ca4a192-5980-4a1a-6d1e-201cfb90296f>
+  PrefabRemaps:
+    []
+  Name: Recess behind door leaf
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 785a36fd-55e2-4af9-8620-b0e6d4d6225a
+  Mesh: !<reference> 21e0debf-9219-47e9-90c5-3a08b59afb93
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/6f50bbc5-f441-4d91-4bf5-b14afc7273dd>
+  PrefabRemaps:
+    []
+  Name: Modular jamb left
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 785a36fd-55e2-4af9-8620-b0e6d4d6225a
+  Mesh: !<reference> fa5e88f6-4701-47ba-894a-b21a3779a809
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6ff8effe-ee1c-49bc-6c1c-775e8b662e59>
+  PrefabRemaps:
+    []
+  Name: Concealed hinge covers
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a28d49c8-95fb-47fb-76b6-8cb85656f289
+- !<RenderMeshVisual/7232e1e7-65af-4299-653c-f26464643832>
+  PrefabRemaps:
+    []
+  Name: Vertical fluted insert
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 65bc6e41-e8d5-4a4b-8115-b7973b8f42ad
+  Mesh: !<reference> e4be3872-3e80-4050-a28b-cdfe76f1d81d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/79b002dc-66ca-42ae-5a0e-9906721c240d>
+  PrefabRemaps:
+    []
+  Name: Modular jamb right
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c4db27e5-2ce5-406b-7f5a-809ec8381c3b
+    - !<own> bfe68b87-3e69-4500-5306-e0acf0eb46cf
+- !<SceneObject/7f07be22-d70b-40f1-5303-d089f9484435>
+  PrefabRemaps:
+    []
+  Name: Modular jamb left
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f7fb669d-3666-4e35-5b6e-78df239106c8
+    - !<own> 6f50bbc5-f441-4d91-4bf5-b14afc7273dd
+- !<ObjectPrefabAssetData/a279a9ac-a89c-4ef6-a8e3-47717374e371>
+  Prototype: !<ObjectOwner/f57097fd-f82c-4876-a020-7802ce62e5be>
+    PackagePath: ""
+    objects:
+      - !<own> 2a7ed885-ed4c-497e-531b-6d4f06fc0a63
+- !<RenderMeshVisual/a28d49c8-95fb-47fb-76b6-8cb85656f289>
+  PrefabRemaps:
+    []
+  Name: Concealed hinge covers
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d8a9bba5-a283-4634-84d8-191f403f2335
+  Mesh: !<reference> 457e5448-7583-4580-b46c-1365393e66e1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/ad839dfe-aedf-4418-5dcb-e7db09438d3f>
+  PrefabRemaps:
+    []
+  Name: Modular frame header
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e99ef18b-1ee3-4358-7433-66f6492f957c
+    - !<own> 67bd5593-0d87-48ef-4e7f-345f731040f8
+- !<RenderMeshVisual/baf9df60-bd6a-434f-5504-cc62b0f1e56e>
+  PrefabRemaps:
+    []
+  Name: Low-profile threshold
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 85d868f8-633f-4333-a640-fb2649a848f6
+  Mesh: !<reference> 417f157d-20d0-452e-80fe-122c8ef4b4e0
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/bfe68b87-3e69-4500-5306-e0acf0eb46cf>
+  PrefabRemaps:
+    []
+  Name: Modular jamb right
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 785a36fd-55e2-4af9-8620-b0e6d4d6225a
+  Mesh: !<reference> 1f6fd6a6-84cc-4f75-ad62-a0b4df3fcacf
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/c4db27e5-2ce5-406b-7f5a-809ec8381c3b>
+  PrefabRemaps:
+    []
+  Name: Modular jamb right
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 85d868f8-633f-4333-a640-fb2649a848f6
+  Mesh: !<reference> 3a4d48d7-124b-4584-af3f-281f391055f4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/d41f9ae3-6119-4458-486e-dd5eccb58b7f>
+  PrefabRemaps:
+    []
+  Name: Lever handle and backplate
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d8a9bba5-a283-4634-84d8-191f403f2335
+  Mesh: !<reference> a96f64cf-bffa-46e3-86cf-77a6448ff250
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/e6f5e131-4c16-45ff-70ea-fff8abbe9e39>
+  PrefabRemaps:
+    []
+  Name: Lever handle and backplate
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3d323482-7c13-47f5-63eb-36d12f6b9fd7
+    - !<own> d41f9ae3-6119-4458-486e-dd5eccb58b7f
+- !<RenderMeshVisual/e99ef18b-1ee3-4358-7433-66f6492f957c>
+  PrefabRemaps:
+    []
+  Name: Modular frame header
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 85d868f8-633f-4333-a640-fb2649a848f6
+  Mesh: !<reference> 21dc47ee-cd54-4760-853f-91a000530c24
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/f7fb669d-3666-4e35-5b6e-78df239106c8>
+  PrefabRemaps:
+    []
+  Name: Modular jamb left
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 85d868f8-633f-4333-a640-fb2649a848f6
+  Mesh: !<reference> 4b50d07c-1d5f-4a97-b68c-3af07f6329fa
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

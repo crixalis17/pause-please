@@ -1,0 +1,1201 @@
+- !<AssetImportMetadata/3c192381-9661-4ed0-9ce4-eabbf474327b>
+  ImportedAssetIds:
+    .hidden/Framed print: !<reference> 806b27c2-9a2b-4d49-a207-264be95dc236
+    082016d51025fa97: !<reference> e9a0db21-25d4-4fea-8f2a-8e4fe270e567
+    0835287431c36394: !<reference> a3a8c267-d764-44fb-a7df-760bfa95e5e0
+    12ed8ed79e644a12: !<reference> c926e221-4150-443f-96bf-f16700480849
+    13279286afa7cca3: !<reference> b875a568-ceff-47dd-bf67-a95bc20d4865
+    142d940106d5dde0: !<reference> 59c18fa8-6286-4bad-bf9f-b7f5e407d5d1
+    1ac7c1223c9ddb02: !<reference> 43720eb1-965f-4402-b158-a10491b8d174
+    23ad5767640b8ebe: !<reference> 1229695f-133e-417c-b8d8-aaa4131f73c2
+    2587e7574597df8c: !<reference> f2349270-484c-4d6e-bb10-bd8358d92f47
+    26ba073d67b9d0dd: !<reference> d416cfd8-4d45-45b4-ab8f-1c79f4a2ae00
+    2c654043df109ea8: !<reference> af47171f-46df-4de8-9a7d-b01d76f8b29c
+    2e76a22a9be3fba4: !<reference> 5f3e5439-ea4b-4bb6-b3b2-c71eeac2b9e8
+    2fb9e35093a80c79: !<reference> 33f774b6-c3fa-430a-8683-d2d64f94fd14
+    36d12c082a0cbd9e: !<reference> 58a4a43d-2cf2-4893-a08c-df0c8ccec172
+    382ab27da1ef3aab: !<reference> 6a515460-4841-4b63-bb40-f50e3e720813
+    3b0b856edd17be43: !<reference> ac530ec9-7a56-4a55-96e2-aca8ddc24c11
+    3cd54336983bfb5c: !<reference> 4b08aea1-b33a-4ae5-ba14-14e0d7a93b54
+    3e1999a1c41c367c: !<reference> d06462a7-0275-4624-8535-545f689430fa
+    3ef802ffd7bb1a92: !<reference> 056ac76c-c478-4d0a-b6d2-1c915037cedc
+    4106777b49176d59: !<reference> a92dc266-5004-4d96-abcd-3119d2bf4768
+    45605fc3a9fe4e9a: !<reference> d94539f4-a693-47e5-a978-848925d49669
+    4b666905d7214e3a: !<reference> abb576c9-9d11-4a2c-95ca-25fe4659f364
+    51bc093f128757ce: !<reference> 4d6325b1-6cc4-418b-8d15-2899ecf76ac7
+    546f6c354c3f28a6: !<reference> a9be250f-cf68-4107-be99-d8ad826ed63a
+    5a0a717e189c03e6: !<reference> fe20d7d5-988d-4cad-9d7c-e06e555f61a7
+    5eac00c5c3026b7c: !<reference> 838380e8-3174-435d-9bd6-ace2d9a3665f
+    60b8f351a1ca1c67: !<reference> 89d10491-3f81-486c-b3bd-0d6b842cca19
+    66a636743c748cb2: !<reference> 2111a148-fee1-472b-9266-e09b54d6970b
+    6ce1d6e74c386854: !<reference> 5fe838cb-cde3-4782-a2c5-84885b1ee37d
+    768a838cc3491b92: !<reference> 47a4f4d2-181f-4da8-894f-7340deb78d56
+    7d937d74836589f0: !<reference> 762df513-7ee9-48dc-a0a8-f1e064ae62e4
+    830bfaffd530cc7f: !<reference> 02eb9a4d-b45a-4f9c-838a-b9e9c80c3edf
+    86f68d66110c621a: !<reference> 82cdeffa-b149-4533-9968-9b11886048a5
+    88ab437fd121cc69: !<reference> d12752f8-2500-4c95-b2ec-e8e58abd9ce7
+    8c2c6f3cf8d060fd: !<reference> fc4c04b4-b8f8-4a53-a906-92064e370b00
+    8c92dadf3a53e358: !<reference> 34532bc7-97d4-462d-9bbe-c6eb7af343e2
+    8d3e9e182d097bb0: !<reference> a4d06ebb-281f-4a83-a4f2-6aa119d06991
+    8e972175a772c139: !<reference> ac499e22-bb7a-47c4-bd69-e6bbcc94ffb2
+    95585f240ae166f4: !<reference> f26bd22a-058a-494a-ac00-2bdc43b3e5d7
+    9613fb05b1bc367d: !<reference> 5b4920d6-bea7-44f0-ab16-69d5141199bd
+    Materials/Framed print: !<reference> 9651483b-8d1f-43b2-9989-6121f2bd35af
+    Materials/Framed print|Framed print|GraphPassInfo: !<reference> 197cbf41-7443-42b5-825d-563c79ef3114
+    Materials/Linen shade: !<reference> 92f25a64-eb74-445f-8b29-cd9254d0ec7c
+    Materials/Linen shade|Linen shade|GraphPassInfo: !<reference> bcfb58ca-a6db-4420-88a9-dc34d20181ff
+    Materials/Oak floorboards: !<reference> ffbab411-623f-4bfe-9318-54779aadef66
+    Materials/Oak floorboards|Oak floorboards|GraphPassInfo: !<reference> 826d3a7f-f060-4817-ab72-1b2fe5860f74
+    Materials/Oat linen: !<reference> 177e24b2-9048-49a4-a554-9b83a85e8175
+    Materials/Oat linen|Oat linen|GraphPassInfo: !<reference> ec0dcb2b-5b1f-4691-adcf-07ec0202819b
+    Materials/Oiled walnut: !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+    Materials/Oiled walnut|Oiled walnut|GraphPassInfo: !<reference> 4c99a53a-e8ad-4c0d-b5a7-85d2ed505473
+    Materials/Satin brass: !<reference> 63c6be2b-c8a8-4de0-afb1-22d6bf4da290
+    Materials/Satin brass|Satin brass|GraphPassInfo: !<reference> 7546b78f-a534-4d2f-ab5a-a61227007883
+    Materials/Soft plaster: !<reference> 406809a9-4c4b-4030-9904-40e972edbd01
+    Materials/Soft plaster|Soft plaster|GraphPassInfo: !<reference> bbd0d806-1a39-492d-a736-ebe8212c436b
+    Materials/Washed sage quilt: !<reference> 56d1c259-7f3a-483c-80f5-dced0b5db904
+    Materials/Washed sage quilt|Washed sage quilt|GraphPassInfo: !<reference> 9b93e840-8195-45c3-8736-1819b441bc1a
+    Meshes/Brass pull: !<reference> e6f9297b-64ac-4d74-9c93-731f4d31a31b
+    Meshes/Brass pull1: !<reference> e0a631e8-8653-4770-bda0-a3e80623bd1a
+    Meshes/Draped quilt and sewn channels: !<reference> b263964a-b17d-4fc9-afec-737e23cbbb6a
+    Meshes/Drawer front: !<reference> ced21fae-10e7-48ba-835f-970c9a15c364
+    Meshes/Drawer front1: !<reference> 0204eb48-685d-4c36-bb68-5ce8c7e9dcb4
+    Meshes/Headboard backing: !<reference> 1559ea82-2b1c-47c8-8434-108f75101508
+    Meshes/Lamp foot: !<reference> 51380fde-1ff5-4ee3-ae27-2fde74eb2c1b
+    Meshes/Lamp stem: !<reference> b2278b0b-2b7b-47f6-be6d-802c301edab9
+    Meshes/Linen headboard: !<reference> 7a9f4f25-8c01-412c-8c22-7f3417a1a792
+    Meshes/Linen pillow left: !<reference> 24720b4e-cbbe-4a8d-a926-6149bbc914e1
+    Meshes/Linen pillow right: !<reference> 89751971-9225-4689-8085-d3800cc17b3b
+    Meshes/Mattress: !<reference> 9bc07cd5-c2eb-4b6a-805f-61ec26b07efe
+    Meshes/Muted print: !<reference> 096a3a99-90ed-437c-afb8-3158daed3042
+    Meshes/Nightstand cabinet: !<reference> fa7cbf1b-6a2f-4d2a-a9e0-d84f24617436
+    Meshes/Nightstand foot: !<reference> 10471560-a69c-4a18-8a4d-fec619d85cba
+    Meshes/Nightstand foot1: !<reference> a81d9db9-d0a7-48e0-97ef-b588d652d3a4
+    Meshes/Nightstand foot2: !<reference> c8e18c53-36f5-433c-a12a-3d3bfadd6727
+    Meshes/Nightstand foot3: !<reference> 3e05bb47-c068-45e6-a089-e522d229dc0a
+    Meshes/Nightstand top: !<reference> 42115c57-9d52-44d9-9fe8-89b61d670d67
+    Meshes/Oak floor: !<reference> 2cb09bde-cb77-411f-bf8f-1b185a322df5
+    Meshes/Paperback cloth cover: !<reference> eb608aba-80dc-4201-8a0a-4dc2e7f28d0b
+    Meshes/Paperback on nightstand: !<reference> dd87d1ba-f93f-442f-8aa8-19d2473421ee
+    Meshes/Picture frame: !<reference> 4f589045-bae1-4a85-8628-cf645a4462e4
+    Meshes/Picture mat: !<reference> 44bed854-34c2-43bc-b5c7-fbe26da48e0d
+    Meshes/Plaster back wall: !<reference> 81049e3f-a559-48cd-ad68-c94ec00cb49c
+    Meshes/Tapered linen lampshade: !<reference> c321c3b9-2e8b-4a18-95d6-720e797808d5
+    Meshes/Upholstered bed frame: !<reference> 459d5303-af78-47eb-9b52-663a675fb04f
+    Meshes/Wood baseboard: !<reference> c5a4dc9f-97d2-4deb-9b74-ef3e06310fe9
+    Scene: !<reference> 7541d540-eb3e-42f6-a4cf-a3defad6b557
+    Textures/Framed print: !<reference> 46ea4dcc-c91a-4231-8b90-68bfe9cc3ab0
+    Textures/Linen shade: !<reference> f448f53d-b49a-4520-bc28-63e62b082a4c
+    Textures/Oak floorboards: !<reference> 5e2e3713-d1f9-4220-9be5-64a616fda378
+    Textures/Oat linen: !<reference> ab042d89-6e1c-4037-8663-c3a374011499
+    Textures/Oiled walnut: !<reference> df59c966-8807-44f2-a933-c64a9ca1ab9c
+    Textures/Soft plaster: !<reference> 619611f2-0791-410a-a8d3-7e7bac0e6c91
+    Textures/Washed sage quilt: !<reference> 790eb81e-743e-4073-b4d6-f326bacfc51c
+    a8d112e92812681c: !<reference> 38be50a9-587a-4aa9-b1b5-0a1ba346860e
+    acb1bc1ab34428bd: !<reference> 805d45da-0334-4141-9199-14126f7728ab
+    b0de6f36513b2854: !<reference> 6cdb259d-5b6b-498e-90c4-f0f67fc2aca2
+    b2e7b65c1772e4a1: !<reference> 00c6659c-b313-4864-b7b7-40eec8bd337c
+    b54f084d5776bf00: !<reference> b23545a8-557a-4b5e-8501-1348f9d288e9
+    b70c8a56f6f054be: !<reference> b76f39a6-333e-45ab-af02-a57a815c8268
+    d26d90744fe4b6f4: !<reference> 2ea776d0-e2bc-4a5c-bf15-72605511b6e0
+    d7be4f8e6e8e1033: !<reference> 0fda2a77-78c4-421a-8bdf-28ed254067cc
+    e1a04ed3efc46352: !<reference> 588f3112-f5b7-4ff8-ad9f-db1f7cb05994
+    e8193c6a0c5dc6c1: !<reference> 6e999bab-ba3d-4f2c-beb0-095dc989e836
+    e84166e43758083b: !<reference> 99d65f6a-e2f5-4462-9de0-d42906335fa3
+    f038c7ca053fc938: !<reference> 7d7d5d83-ed39-41eb-ad17-0bf3f9b73360
+    f74b9455a36cfc21: !<reference> 73b893ea-15cf-408a-9c36-b268070aeaf2
+    f957e99c7c772797: !<reference> a26e3ca4-1d49-47ef-92cd-5e0b96cd7ad1
+    fac9b28738a9ac28: !<reference> 057f59c0-b407-43f0-b565-ef6adb8f99ac
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 7541d540-eb3e-42f6-a4cf-a3defad6b557
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> c03f9a77-e08b-4aac-8c1d-8ddb705ff780
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/00c6659c-b313-4864-4848-bf113742cc83>
+  PrefabRemaps:
+    []
+  Name: Headboard backing
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> 1559ea82-2b1c-47c8-8434-108f75101508
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/02eb9a4d-b45a-4f9c-7c75-461637f3c120>
+  PrefabRemaps:
+    []
+  Name: Nightstand cabinet
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d94539f4-a693-47e5-5687-7b76da2b6996
+- !<RenderMeshVisual/056ac76c-c478-4d0a-492d-e36eafc83123>
+  PrefabRemaps:
+    []
+  Name: Linen pillow right
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 177e24b2-9048-49a4-a554-9b83a85e8175
+  Mesh: !<reference> 89751971-9225-4689-8085-d3800cc17b3b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/057f59c0-b407-43f0-4a9a-109524706653>
+  PrefabRemaps:
+    []
+  Name: Oak floor
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ffbab411-623f-4bfe-9318-54779aadef66
+  Mesh: !<reference> 2cb09bde-cb77-411f-bf8f-1b185a322df5
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/0fda2a77-78c4-421a-7420-d712dabf9833>
+  PrefabRemaps:
+    []
+  Name: Brass pull
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 248b10aa-45f7-21a9-c54d-f51c0f91aec5
+- !<SceneObject/1229695f-133e-417c-4727-555bece08c3d>
+  PrefabRemaps:
+    []
+  Name: Oak floor
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 057f59c0-b407-43f0-4a9a-109524706653
+- !<SceneObject/2111a148-fee1-472b-6d99-1f64ab2968f4>
+  PrefabRemaps:
+    []
+  Name: Lamp foot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d06462a7-0275-4624-7aca-aba0976bcf05
+- !<RenderMeshVisual/248b10aa-45f7-21a9-c54d-f51c0f91aebb>
+  PrefabRemaps:
+    []
+  Name: Nightstand foot
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> c8e18c53-36f5-433c-a12a-3d3bfadd6727
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/248b10aa-45f7-21a9-c54d-f51c0f91aebd>
+  PrefabRemaps:
+    []
+  Name: Nightstand foot
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> a81d9db9-d0a7-48e0-97ef-b588d652d3a4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/248b10aa-45f7-21a9-c54d-f51c0f91aebf>
+  PrefabRemaps:
+    []
+  Name: Nightstand foot
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> 10471560-a69c-4a18-8a4d-fec619d85cba
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/248b10aa-45f7-21a9-c54d-f51c0f91aec5>
+  PrefabRemaps:
+    []
+  Name: Brass pull
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 63c6be2b-c8a8-4de0-afb1-22d6bf4da290
+  Mesh: !<reference> e6f9297b-64ac-4d74-9c93-731f4d31a31b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/248b10aa-45f7-21a9-c54d-f51c0f91aec7>
+  PrefabRemaps:
+    []
+  Name: Drawer front
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> ced21fae-10e7-48ba-835f-970c9a15c364
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/2ea776d0-e2bc-4a5c-40ea-8d9faaee491f>
+  PrefabRemaps:
+    []
+  Name: Brass pull
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7d7d5d83-ed39-41eb-52e8-f40c0648cc9f
+- !<SceneObject/33f774b6-c3fa-430a-797c-2d29b06b02eb>
+  PrefabRemaps:
+    []
+  Name: Linen headboard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 99d65f6a-e2f5-4462-621f-2bd6f9cca05c
+- !<SceneObject/34532bc7-97d4-462d-6441-3914850cbc1d>
+  PrefabRemaps:
+    []
+  Name: Picture frame
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 73b893ea-15cf-408a-63c9-4d97f8f5150d
+- !<RenderMeshVisual/38be50a9-587a-4aa9-4e4a-f5e45cb979f1>
+  PrefabRemaps:
+    []
+  Name: Nightstand top
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> 42115c57-9d52-44d9-9fe8-89b61d670d67
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/43720eb1-965f-4402-4ea7-5efb6e472e8b>
+  PrefabRemaps:
+    []
+  Name: Tapered linen lampshade
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 59c18fa8-6286-4bad-4060-480a1bf82a2e
+- !<SceneObject/47a4f4d2-181f-4da8-76b0-8cbf214872a9>
+  PrefabRemaps:
+    []
+  Name: Linen pillow right
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 056ac76c-c478-4d0a-492d-e36eafc83123
+- !<SceneObject/4b08aea1-b33a-4ae5-45eb-eb1f2856c4ab>
+  PrefabRemaps:
+    []
+  Name: Wood baseboard
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> fe20d7d5-988d-4cad-6283-1f91aaa09e58
+- !<RenderMeshVisual/4d6325b1-6cc4-418b-72ea-d76613089538>
+  PrefabRemaps:
+    []
+  Name: Picture mat
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 177e24b2-9048-49a4-a554-9b83a85e8175
+  Mesh: !<reference> 44bed854-34c2-43bc-b5c7-fbe26da48e0d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/588f3112-f5b7-4ff8-5260-24e0834fa66b>
+  PrefabRemaps:
+    []
+  Name: Headboard backing
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 00c6659c-b313-4864-4848-bf113742cc83
+- !<SceneObject/58a4a43d-2cf2-4893-5f73-20f373313e8d>
+  PrefabRemaps:
+    []
+  Name: Mattress
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 82cdeffa-b149-4533-6697-64ee779fb75a
+- !<RenderMeshVisual/59c18fa8-6286-4bad-4060-480a1bf82a2e>
+  PrefabRemaps:
+    []
+  Name: Tapered linen lampshade
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 92f25a64-eb74-445f-8b29-cd9254d0ec7c
+  Mesh: !<reference> c321c3b9-2e8b-4a18-95d6-720e797808d5
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/5b4920d6-bea7-44f0-54e9-962aebee6642>
+  PrefabRemaps:
+    []
+  Name: Paperback on nightstand
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f2349270-484c-4d6e-44ef-427ca726d0b8
+- !<RenderMeshVisual/5f3e5439-ea4b-4bb6-4c4d-38e1153d4617>
+  PrefabRemaps:
+    []
+  Name: Muted print
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9651483b-8d1f-43b2-9989-6121f2bd35af
+  Mesh: !<reference> 096a3a99-90ed-437c-afb8-3158daed3042
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/5fe838cb-cde3-4782-5d3a-7b77a4e11c82>
+  PrefabRemaps:
+    []
+  Name: Upholstered bed frame
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e9a0db21-25d4-4fea-70d5-71b01d8f1a98
+- !<RenderMeshVisual/6a515460-4841-4b63-44bf-0af1c18df7ec>
+  PrefabRemaps:
+    []
+  Name: Plaster back wall
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 406809a9-4c4b-4030-9904-40e972edbd01
+  Mesh: !<reference> 81049e3f-a559-48cd-ad68-c94ec00cb49c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6cdb259d-5b6b-498e-6f3b-0f09803d535d>
+  PrefabRemaps:
+    []
+  Name: Nightstand foot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 248b10aa-45f7-21a9-c54d-f51c0f91aebf
+- !<SceneObject/6e999bab-ba3d-4f2c-414f-f6a2367617c9>
+  PrefabRemaps:
+    []
+  Name: Nightstand foot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 248b10aa-45f7-21a9-c54d-f51c0f91aebd
+- !<RenderMeshVisual/73b893ea-15cf-408a-63c9-4d97f8f5150d>
+  PrefabRemaps:
+    []
+  Name: Picture frame
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> 4f589045-bae1-4a85-8628-cf645a4462e4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/762df513-7ee9-48dc-5f57-0e1f9b519d1b>
+  PrefabRemaps:
+    []
+  Name: Drawer front
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> 0204eb48-685d-4c36-bb68-5ce8c7e9dcb4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/7d7d5d83-ed39-41eb-52e8-f40c0648cc9f>
+  PrefabRemaps:
+    []
+  Name: Brass pull
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 63c6be2b-c8a8-4de0-afb1-22d6bf4da290
+  Mesh: !<reference> e0a631e8-8653-4770-bda0-a3e80623bd1a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/805d45da-0334-4141-6e66-ebed9088d754>
+  PrefabRemaps:
+    []
+  Name: Nightstand foot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 248b10aa-45f7-21a9-c54d-f51c0f91aebb
+- !<RenderMeshVisual/82cdeffa-b149-4533-6697-64ee779fb75a>
+  PrefabRemaps:
+    []
+  Name: Mattress
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 177e24b2-9048-49a4-a554-9b83a85e8175
+  Mesh: !<reference> 9bc07cd5-c2eb-4b6a-805f-61ec26b07efe
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/838380e8-3174-435d-6429-531d265c99a0>
+  PrefabRemaps:
+    []
+  Name: Linen pillow left
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 89d10491-3f81-486c-4c42-f2947bd335e6
+- !<RenderMeshVisual/89d10491-3f81-486c-4c42-f2947bd335e6>
+  PrefabRemaps:
+    []
+  Name: Linen pillow left
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 177e24b2-9048-49a4-a554-9b83a85e8175
+  Mesh: !<reference> 24720b4e-cbbe-4a8d-a926-6149bbc914e1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/99d65f6a-e2f5-4462-621f-2bd6f9cca05c>
+  PrefabRemaps:
+    []
+  Name: Linen headboard
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 177e24b2-9048-49a4-a554-9b83a85e8175
+  Mesh: !<reference> 7a9f4f25-8c01-412c-8c22-7f3417a1a792
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a26e3ca4-1d49-47ef-6d32-a1f46932852e>
+  PrefabRemaps:
+    []
+  Name: Muted print
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5f3e5439-ea4b-4bb6-4c4d-38e1153d4617
+- !<RenderMeshVisual/a3a8c267-d764-44fb-5820-89f4056a1a1f>
+  PrefabRemaps:
+    []
+  Name: Draped quilt and sewn channels
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 56d1c259-7f3a-483c-80f5-dced0b5db904
+  Mesh: !<reference> b263964a-b17d-4fc9-afec-737e23cbbb6a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a4d06ebb-281f-4a83-5b0d-955ee62f966e>
+  PrefabRemaps:
+    []
+  Name: Picture mat
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4d6325b1-6cc4-418b-72ea-d76613089538
+- !<SceneObject/a92dc266-5004-4d96-5432-cee62d40b897>
+  PrefabRemaps:
+    []
+  Name: Drawer front
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 248b10aa-45f7-21a9-c54d-f51c0f91aec7
+- !<RenderMeshVisual/a9be250f-cf68-4107-4166-27527d9129c5>
+  PrefabRemaps:
+    []
+  Name: Nightstand foot
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> 3e05bb47-c068-45e6-a089-e522d229dc0a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/abb576c9-9d11-4a2c-6a35-da01b9a60c9b>
+  PrefabRemaps:
+    []
+  Name: Drawer front
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 762df513-7ee9-48dc-5f57-0e1f9b519d1b
+- !<SceneObject/ac499e22-bb7a-47c4-4296-1944336b004d>
+  PrefabRemaps:
+    []
+  Name: Paperback cloth cover
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b23545a8-557a-4b5e-7afe-ecb7062d7716
+- !<RenderMeshVisual/ac530ec9-7a56-4a55-691d-5357223db3ee>
+  PrefabRemaps:
+    []
+  Name: Lamp stem
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 63c6be2b-c8a8-4de0-afb1-22d6bf4da290
+  Mesh: !<reference> b2278b0b-2b7b-47f6-be6d-802c301edab9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/af47171f-46df-4de8-6582-4fe289074d63>
+  PrefabRemaps:
+    []
+  Name: Draped quilt and sewn channels
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a3a8c267-d764-44fb-5820-89f4056a1a1f
+- !<RenderMeshVisual/b23545a8-557a-4b5e-7afe-ecb7062d7716>
+  PrefabRemaps:
+    []
+  Name: Paperback cloth cover
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> eb608aba-80dc-4201-8a0a-4dc2e7f28d0b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b76f39a6-333e-45ab-50fd-5a857ea37d97>
+  PrefabRemaps:
+    []
+  Name: Plaster back wall
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6a515460-4841-4b63-44bf-0af1c18df7ec
+- !<SceneObject/b875a568-ceff-47dd-4098-56a43df2b79a>
+  PrefabRemaps:
+    []
+  Name: Nightstand top
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 38be50a9-587a-4aa9-4e4a-f5e45cb979f1
+- !<ObjectPrefabAssetData/c03f9a77-e08b-4aac-8c1d-8ddb705ff780>
+  Prototype: !<ObjectOwner/c4612525-d323-481e-a819-ae775b8134c2>
+    PackagePath: ""
+    objects:
+      - !<own> d416cfd8-4d45-45b4-5470-e3860b5d51ff
+- !<SceneObject/c926e221-4150-443f-6940-0e98ffb7f7b6>
+  PrefabRemaps:
+    []
+  Name: Lamp stem
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ac530ec9-7a56-4a55-691d-5357223db3ee
+- !<RenderMeshVisual/d06462a7-0275-4624-7aca-aba0976bcf05>
+  PrefabRemaps:
+    []
+  Name: Lamp foot
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 63c6be2b-c8a8-4de0-afb1-22d6bf4da290
+  Mesh: !<reference> 51380fde-1ff5-4ee3-ae27-2fde74eb2c1b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d12752f8-2500-4c95-4d13-171a75426318>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fc4c04b4-b8f8-4a53-56f9-6df9b1c8f4ff
+  Components:
+    []
+- !<SceneObject/d416cfd8-4d45-45b4-5470-e3860b5d51ff>
+  PrefabRemaps:
+    []
+  Name: Bedroom
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d12752f8-2500-4c95-4d13-171a75426318
+  Components:
+    []
+- !<RenderMeshVisual/d94539f4-a693-47e5-5687-7b76da2b6996>
+  PrefabRemaps:
+    []
+  Name: Nightstand cabinet
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> fa7cbf1b-6a2f-4d2a-a9e0-d84f24617436
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/e9a0db21-25d4-4fea-70d5-71b01d8f1a98>
+  PrefabRemaps:
+    []
+  Name: Upholstered bed frame
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> 459d5303-af78-47eb-9b52-663a675fb04f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/f2349270-484c-4d6e-44ef-427ca726d0b8>
+  PrefabRemaps:
+    []
+  Name: Paperback on nightstand
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 177e24b2-9048-49a4-a554-9b83a85e8175
+  Mesh: !<reference> dd87d1ba-f93f-442f-8aa8-19d2473421ee
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f26bd22a-058a-494a-53ff-d423bc4c1a28>
+  PrefabRemaps:
+    []
+  Name: Nightstand foot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a9be250f-cf68-4107-4166-27527d9129c5
+- !<SceneObject/fc4c04b4-b8f8-4a53-56f9-6df9b1c8f4ff>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b76f39a6-333e-45ab-50fd-5a857ea37d97
+    - !<own> 1229695f-133e-417c-4727-555bece08c3d
+    - !<own> 4b08aea1-b33a-4ae5-45eb-eb1f2856c4ab
+    - !<own> 5fe838cb-cde3-4782-5d3a-7b77a4e11c82
+    - !<own> 58a4a43d-2cf2-4893-5f73-20f373313e8d
+    - !<own> 33f774b6-c3fa-430a-797c-2d29b06b02eb
+    - !<own> 588f3112-f5b7-4ff8-5260-24e0834fa66b
+    - !<own> af47171f-46df-4de8-6582-4fe289074d63
+    - !<own> 838380e8-3174-435d-6429-531d265c99a0
+    - !<own> 47a4f4d2-181f-4da8-76b0-8cbf214872a9
+    - !<own> b875a568-ceff-47dd-4098-56a43df2b79a
+    - !<own> 02eb9a4d-b45a-4f9c-7c75-461637f3c120
+    - !<own> a92dc266-5004-4d96-5432-cee62d40b897
+    - !<own> 0fda2a77-78c4-421a-7420-d712dabf9833
+    - !<own> abb576c9-9d11-4a2c-6a35-da01b9a60c9b
+    - !<own> 2ea776d0-e2bc-4a5c-40ea-8d9faaee491f
+    - !<own> 6cdb259d-5b6b-498e-6f3b-0f09803d535d
+    - !<own> 6e999bab-ba3d-4f2c-414f-f6a2367617c9
+    - !<own> 805d45da-0334-4141-6e66-ebed9088d754
+    - !<own> f26bd22a-058a-494a-53ff-d423bc4c1a28
+    - !<own> 2111a148-fee1-472b-6d99-1f64ab2968f4
+    - !<own> c926e221-4150-443f-6940-0e98ffb7f7b6
+    - !<own> 43720eb1-965f-4402-4ea7-5efb6e472e8b
+    - !<own> 5b4920d6-bea7-44f0-54e9-962aebee6642
+    - !<own> ac499e22-bb7a-47c4-4296-1944336b004d
+    - !<own> 34532bc7-97d4-462d-6441-3914850cbc1d
+    - !<own> a4d06ebb-281f-4a83-5b0d-955ee62f966e
+    - !<own> a26e3ca4-1d49-47ef-6d32-a1f46932852e
+  Components:
+    []
+- !<RenderMeshVisual/fe20d7d5-988d-4cad-6283-1f91aaa09e58>
+  PrefabRemaps:
+    []
+  Name: Wood baseboard
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 532e1ed7-2664-4af6-837a-29e082d4a20a
+  Mesh: !<reference> c5a4dc9f-97d2-4deb-9b74-ef3e06310fe9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

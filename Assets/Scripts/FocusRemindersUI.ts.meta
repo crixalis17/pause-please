@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/c092ef7a-e40e-467b-9676-91ae022341a4>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> e1ccfcef-3c8e-453a-abf6-aa8bdadb808f
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> e1ccfcef-3c8e-453a-abf6-aa8bdadb808f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 6cf37fad-d453-4f0c-9c6c-60b3e2ef6a14
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/6cf37fad-d453-4f0c-9c6c-60b3e2ef6a14>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: e0acde63-efab-4701-a867-53801b2ea6a4
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    font: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - font: !<reference.Font> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.Font font

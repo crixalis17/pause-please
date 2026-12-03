@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/3d3316bc-9d62-4ad9-a900-4021277a6d3a>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 85791d6a-4c0e-4a56-b22b-0293df4a43fa
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 85791d6a-4c0e-4a56-b22b-0293df4a43fa
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 2304d1cc-fe8b-4695-8265-c911c2c7411a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/2304d1cc-fe8b-4695-8265-c911c2c7411a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 96e1b198-2980-4b61-ba49-e411305ccba9
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bedroom: false
+    model: false
+    reminderRoot: false
+    uiRoot: false
+    viewCamera: false
+    virtualPhone: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - model: !<reference.MLAsset> 00000000-0000-0000-0000-000000000000
+      viewCamera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      uiRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      reminderRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      virtualPhone: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      bedroom: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.MLAsset model
+    - // @input Component.Camera viewCamera
+    - // @input SceneObject uiRoot
+    - // @input SceneObject reminderRoot
+    - // @input SceneObject virtualPhone
+    - // @input SceneObject bedroom

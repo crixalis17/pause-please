@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/9b61e0f2-3c14-4725-9d6c-093e97a56ec0>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> c82d4631-5f1d-4c56-8072-7fc7ef263bef
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> c82d4631-5f1d-4c56-8072-7fc7ef263bef
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> def00f7f-a9c2-49e5-873d-97747c2a1480
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/def00f7f-a9c2-49e5-873d-97747c2a1480>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: a013abd8-7475-4829-a8f0-2f613e6012a7
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    baseboard: false
+    camera: false
+    floor: false
+    phone: false
+    room: false
+    wall: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      room: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      phone: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      wall: !<reference.RenderMeshVisual> 00000000-0000-0000-0000-000000000000
+      floor: !<reference.RenderMeshVisual> 00000000-0000-0000-0000-000000000000
+      baseboard: !<reference.RenderMeshVisual> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Component.Camera camera
+    - // @input SceneObject room
+    - // @input SceneObject phone
+    - // @input Component.RenderMeshVisual wall
+    - // @input Component.RenderMeshVisual floor
+    - // @input Component.RenderMeshVisual baseboard

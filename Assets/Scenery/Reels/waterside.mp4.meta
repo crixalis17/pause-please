@@ -1,0 +1,20 @@
+- !<AssetImportMetadata/f392e9d7-3bf1-4e2a-ab86-776e8bf1d434>
+  ImportedAssetIds:
+    VideoTexture: !<reference> 43dfc999-873b-4476-b849-0659273146b6
+  ImporterName: VideoTextureImporter
+  PrimaryAsset: !<reference> 43dfc999-873b-4476-b849-0659273146b6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    VideoTexture: !<own> 6bf3d047-801b-405a-849d-9489d06d7ab6
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<VideoTextureAssetData/6bf3d047-801b-405a-849d-9489d06d7ab6>
+  AutoPlay: true
+  MixToSnap: false
+  Volume: 1.000000

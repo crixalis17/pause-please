@@ -1,0 +1,68 @@
+- !<AssetImportMetadata/11b6243a-cdec-442d-b84f-6c9697f00854>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d2e0dcfa-074b-4047-bd56-81d29ffa5f38
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d2e0dcfa-074b-4047-bd56-81d29ffa5f38
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 20b042cc-e45b-496d-8f96-cc7ee7009f9c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/20b042cc-e45b-496d-8f96-cc7ee7009f9c>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 2dccae74-96e8-4619-9eb0-9bdc94fc7924
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bedroom: false
+    carryGapSeconds: false
+    debugColliders: false
+    phoneScreen: false
+    scrollThresholdSeconds: false
+    sittingThresholdSeconds: false
+    snoozeSeconds: false
+    ui: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - ui: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      scrollThresholdSeconds: !<float> 10.000000
+      sittingThresholdSeconds: !<float> 15.000000
+      carryGapSeconds: !<float> 30.000000
+      snoozeSeconds: !<float> 5.000000
+      debugColliders: false
+      bedroom: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      phoneScreen: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 ui
+    - // @input float scrollThresholdSeconds = 10
+    - // @input float sittingThresholdSeconds = 15
+    - // @input float carryGapSeconds = 30
+    - // @input float snoozeSeconds = 5
+    - // @input bool debugColliders
+    - // @input AssignableType_2 bedroom
+    - // @input AssignableType_3 phoneScreen

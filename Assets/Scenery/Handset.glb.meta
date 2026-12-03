@@ -1,0 +1,651 @@
+- !<AssetImportMetadata/95b58dc7-7421-4f47-a59a-7a4753bb3d18>
+  ImportedAssetIds:
+    .hidden/Brushed graphite rim: !<reference> 75c1aebd-b1b4-4036-9f4e-d5d281afeefd
+    0a03195d396f7090: !<reference> 83901cc7-e906-44fd-90eb-daa04e24e57c
+    0be18e4eb4f4bc40: !<reference> 54907957-6a26-4c2a-952e-9e647851e2bc
+    18ae487e33c11382: !<reference> cd6a0c36-1098-4d2a-8028-9d7b8971141a
+    258e097b9463a478: !<reference> 55ff1c4b-8410-4a0e-8fac-82425104d2dc
+    25e98d5a97d6216b: !<reference> 3929d931-acbb-4b7b-8bc3-b77ec888cc17
+    26ba073d67b9d0dd: !<reference> ad45deea-202b-4b4d-9d8a-6f78ef24ef4c
+    382af64d406389ad: !<reference> 2abcd37c-9220-4deb-806b-a87de85189b1
+    384695bc81aec0a6: !<reference> 5a6faf2a-38ac-40e3-b7e1-f5b61a2eee3f
+    44671fcaa91ce3f8: !<reference> dca1e5f1-fed2-4132-8075-873122df7ec9
+    4e7428b86c6ef4d6: !<reference> d7699bd5-12c6-4617-8e62-d0903203d4c3
+    54b7827f5443ab2b: !<reference> 61f11dcb-24f9-4e33-8535-d86a49006949
+    588940c0240b3e6b: !<reference> 4c9d7298-741e-4222-85a3-2f6762130ea4
+    59f2043b9157b604: !<reference> 2700dcf7-a8e0-4139-a6a2-dd3be5c57b05
+    5be0be777d1a2d37: !<reference> c202e6e9-8c61-4fe9-9901-ef2b8c2c7467
+    6913bc877fd98f3a: !<reference> dc29b51e-7259-42de-b8c3-b5fc53c759e7
+    69a80389e4d09517: !<reference> 18b2ac00-09a0-4d97-a34a-6c8be3a25cce
+    6c822ef9fc763bd9: !<reference> d0c0ba21-899f-4a67-a6a1-a1ef87b161b8
+    7fb31d4691bf9d1b: !<reference> 73a52d6b-eb74-4015-bc5a-7bda0eef4d61
+    88ab437fd121cc69: !<reference> c052b2bb-0026-4337-a0bf-061be7b6cbe1
+    8c2c6f3cf8d060fd: !<reference> 20f1e1af-f46b-443a-b1f0-cc35fbcd6e4f
+    8e00ce0d0c0081ae: !<reference> 9f90dee5-e88f-48aa-a3e0-82c5dc87948b
+    91779574815e0582: !<reference> f3238d0f-7b28-48ae-8ac0-4246103b8189
+    Materials/Brushed graphite rim: !<reference> 9853053a-fa25-442f-b7a7-9d5da4106f8c
+    Materials/Brushed graphite rim|Brushed graphite rim|GraphPassInfo: !<reference> a74479bc-d4e9-46d0-b6d2-273d5914fae4
+    Materials/Dark glass surround: !<reference> 0212e206-8776-46c4-bd2f-215ece5f4527
+    Materials/Dark glass surround|Dark glass surround|GraphPassInfo: !<reference> c7d92eb7-313d-401f-8b03-d74def7ea32f
+    Materials/Frosted graphite back: !<reference> d67dffbf-907e-4605-88ba-fcf82552bc18
+    Materials/Frosted graphite back|Frosted graphite back|GraphPassInfo: !<reference> d7ac2c47-5c42-4583-a9d5-dcc5752d5255
+    Materials/Optical glass: !<reference> 33c31a11-2ffc-4dd3-9967-1b4ff133ed90
+    Materials/Optical glass|Optical glass|GraphPassInfo: !<reference> 1427c7f9-3d96-4e8b-bd5d-1cd52e57aaa0
+    Materials/Sample Feed display: !<reference> 2cd0da57-7bed-4ffc-ad28-93b0653d985c
+    Materials/Sample Feed display|Sample Feed display|GraphPassInfo: !<reference> 750e8a7b-9e20-4809-b6ab-1d03fd1277ea
+    Materials/Satin frame edge: !<reference> 8cded88e-3540-4618-8ccb-49c57ba3c58d
+    Materials/Satin frame edge|Satin frame edge|GraphPassInfo: !<reference> 4033769c-52da-4c64-aa86-d8e362598ff4
+    Meshes/Camera island: !<reference> 07a68968-dcc4-4630-9f45-6813937d6d79
+    Meshes/Charging port: !<reference> 2cb501f9-5c34-45cc-8b2f-5b04f114218d
+    Meshes/Frosted back glass: !<reference> 32bf2083-0caf-4894-8c7d-970fb7bfacc9
+    Meshes/Glass bezel: !<reference> 1269c07c-96bf-4c4b-a3dd-b4507820576b
+    Meshes/Metal chassis: !<reference> 4adcbf2b-a51e-49b6-ab50-371d1d89a29a
+    Meshes/Power key: !<reference> 4bc96575-abd0-473b-a593-9d793a6a518c
+    Meshes/Rear camera glass: !<reference> 24707e91-f26e-4046-9a81-45a6a020bdcd
+    Meshes/Rear camera glass1: !<reference> d1f5d2b7-10c2-482d-88bf-7a2561784654
+    Meshes/Rear camera ring: !<reference> e5f5b2e7-e08b-4e94-896a-bea82b5e91b1
+    Meshes/Rear camera ring1: !<reference> 028bdce5-b381-4528-ae3d-a774453fa7f5
+    Meshes/Screen: !<reference> 3cd954c7-0827-46e5-8e79-1eb91895d053
+    Meshes/Screen edge: !<reference> 0e7788a0-699b-4762-8a15-c4a621ec4b1c
+    Meshes/Volume key: !<reference> de540cfc-e463-4560-ac48-e48c6a20a15d
+    Meshes/Volume key1: !<reference> b8d61e61-2043-4eed-af77-2f5ca3a0f840
+    Scene: !<reference> e03db808-44ab-4209-83c3-f8c5da4cf527
+    Textures/Sample Feed display: !<reference> 2af04c76-fc63-4b6e-bb73-2fa923b06d52
+    ad4c5e3b39281d03: !<reference> 4e4eb075-6bf1-482e-bba2-0fec57a4ac9e
+    ae86edb10bfb226e: !<reference> a6abfbaa-b5e7-4f53-b245-ac82440aadf5
+    afd5819cc6c4d6a7: !<reference> 99be4c33-78a0-4441-89f0-1bcdce88d606
+    b4588aca1da4819a: !<reference> ff2e7965-9702-431c-9ef4-b3fbbe66dcd9
+    c19877e64ce1c6a4: !<reference> b9c4cec4-b5c6-4bf6-aa2a-517cfb03fa77
+    c8fd0e9a2707229a: !<reference> 5ff3e50c-43f2-40db-b5f8-62d63d1f4257
+    d8500d0742b384f1: !<reference> a24863b0-8300-4298-8e6c-3280c707678b
+    e789564e8fb7ddd1: !<reference> 10cd8f45-3249-48ee-aa8a-e3526d73d201
+    e8641dfb7433d576: !<reference> 01fa3c9e-72d4-415b-a169-1cc040d55018
+    f8cbc5721669116e: !<reference> 8c2cc4c0-0806-491c-bbf7-5a381529cf00
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> e03db808-44ab-4209-83c3-f8c5da4cf527
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> b2524215-a4f9-4aef-ba77-1a1274570621
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/01fa3c9e-72d4-415b-5e96-e33fbf2aafe7>
+  PrefabRemaps:
+    []
+  Name: Rear camera ring
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8cded88e-3540-4618-8ccb-49c57ba3c58d
+  Mesh: !<reference> e5f5b2e7-e08b-4e94-896a-bea82b5e91b1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/10cd8f45-3249-48ee-5575-1cad928c2dfe>
+  PrefabRemaps:
+    []
+  Name: Camera island
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8c2cc4c0-0806-491c-4408-a5c7ead630ff
+- !<RenderMeshVisual/18b2ac00-09a0-4d97-5cb5-93741c5da331>
+  PrefabRemaps:
+    []
+  Name: Glass bezel
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0212e206-8776-46c4-bd2f-215ece5f4527
+  Mesh: !<reference> 1269c07c-96bf-4c4b-a3dd-b4507820576b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/20f1e1af-f46b-443a-4e0f-33ca043291b0>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3929d931-acbb-4b7b-743c-4881377733e8
+    - !<own> 83901cc7-e906-44fd-6f14-255fb1db1a83
+    - !<own> a6abfbaa-b5e7-4f53-4dba-537dbbf5520a
+    - !<own> 2abcd37c-9220-4deb-7f94-578217ae764e
+    - !<own> a24863b0-8300-4298-7193-cd7f38f89874
+    - !<own> 10cd8f45-3249-48ee-5575-1cad928c2dfe
+    - !<own> ff2e7965-9702-431c-610b-4c0441992326
+    - !<own> 4e4eb075-6bf1-482e-445d-f013a85b5361
+    - !<own> 61f11dcb-24f9-4e33-7aca-2795b6ff96b6
+    - !<own> dca1e5f1-fed2-4132-7f8a-78cedd208136
+    - !<own> d0c0ba21-899f-4a67-595e-5e10784e9e47
+    - !<own> 5ff3e50c-43f2-40db-4a07-9d29c2e0bda8
+    - !<own> 5a6faf2a-38ac-40e3-481e-0a49e5d111c0
+    - !<own> 2700dcf7-a8e0-4139-595d-22c41a3a84fa
+  Components:
+    []
+- !<RenderMeshVisual/248b10a8-99bd-26a2-c54d-f51e5d388fe2>
+  PrefabRemaps:
+    []
+  Name: Volume key
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8cded88e-3540-4618-8ccb-49c57ba3c58d
+  Mesh: !<reference> b8d61e61-2043-4eed-af77-2f5ca3a0f840
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/248b10a8-99bd-26a2-c54d-f51e5d388fea>
+  PrefabRemaps:
+    []
+  Name: Rear camera ring
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8cded88e-3540-4618-8ccb-49c57ba3c58d
+  Mesh: !<reference> 028bdce5-b381-4528-ae3d-a774453fa7f5
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/248b10a8-99bd-26a2-c54d-f51e5d388fec>
+  PrefabRemaps:
+    []
+  Name: Rear camera glass
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 33c31a11-2ffc-4dd3-9967-1b4ff133ed90
+  Mesh: !<reference> 24707e91-f26e-4046-9a81-45a6a020bdcd
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/2700dcf7-a8e0-4139-595d-22c41a3a84fa>
+  PrefabRemaps:
+    []
+  Name: Charging port
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9f90dee5-e88f-48aa-5c1f-7d3a23786b74
+- !<SceneObject/2abcd37c-9220-4deb-7f94-578217ae764e>
+  PrefabRemaps:
+    []
+  Name: Screen
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 73a52d6b-eb74-4015-43a5-8425f110b29e
+- !<SceneObject/3929d931-acbb-4b7b-743c-4881377733e8>
+  PrefabRemaps:
+    []
+  Name: Metal chassis
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4c9d7298-741e-4222-7a5c-d0989decf15b
+- !<RenderMeshVisual/4c9d7298-741e-4222-7a5c-d0989decf15b>
+  PrefabRemaps:
+    []
+  Name: Metal chassis
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9853053a-fa25-442f-b7a7-9d5da4106f8c
+  Mesh: !<reference> 4adcbf2b-a51e-49b6-ab50-371d1d89a29a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/4e4eb075-6bf1-482e-445d-f013a85b5361>
+  PrefabRemaps:
+    []
+  Name: Rear camera glass
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 248b10a8-99bd-26a2-c54d-f51e5d388fec
+- !<RenderMeshVisual/54907957-6a26-4c2a-6ad1-619b87ae1d43>
+  PrefabRemaps:
+    []
+  Name: Frosted back glass
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d67dffbf-907e-4605-88ba-fcf82552bc18
+  Mesh: !<reference> 32bf2083-0caf-4894-8c7d-970fb7bfacc9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/55ff1c4b-8410-4a0e-7053-7dbdaefb2d23>
+  PrefabRemaps:
+    []
+  Name: Rear camera glass
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 33c31a11-2ffc-4dd3-9967-1b4ff133ed90
+  Mesh: !<reference> d1f5d2b7-10c2-482d-88bf-7a2561784654
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/5a6faf2a-38ac-40e3-481e-0a49e5d111c0>
+  PrefabRemaps:
+    []
+  Name: Volume key
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 248b10a8-99bd-26a2-c54d-f51e5d388fe2
+- !<SceneObject/5ff3e50c-43f2-40db-4a07-9d29c2e0bda8>
+  PrefabRemaps:
+    []
+  Name: Volume key
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d7699bd5-12c6-4617-719d-2f6fcdfc2b3c
+- !<SceneObject/61f11dcb-24f9-4e33-7aca-2795b6ff96b6>
+  PrefabRemaps:
+    []
+  Name: Rear camera ring
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 248b10a8-99bd-26a2-c54d-f51e5d388fea
+- !<RenderMeshVisual/73a52d6b-eb74-4015-43a5-8425f110b29e>
+  PrefabRemaps:
+    []
+  Name: Screen
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2cd0da57-7bed-4ffc-ad28-93b0653d985c
+  Mesh: !<reference> 3cd954c7-0827-46e5-8e79-1eb91895d053
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/83901cc7-e906-44fd-6f14-255fb1db1a83>
+  PrefabRemaps:
+    []
+  Name: Screen edge
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 99be4c33-78a0-4441-760f-e432317729f9
+- !<RenderMeshVisual/8c2cc4c0-0806-491c-4408-a5c7ead630ff>
+  PrefabRemaps:
+    []
+  Name: Camera island
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0212e206-8776-46c4-bd2f-215ece5f4527
+  Mesh: !<reference> 07a68968-dcc4-4630-9f45-6813937d6d79
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/99be4c33-78a0-4441-760f-e432317729f9>
+  PrefabRemaps:
+    []
+  Name: Screen edge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8cded88e-3540-4618-8ccb-49c57ba3c58d
+  Mesh: !<reference> 0e7788a0-699b-4762-8a15-c4a621ec4b1c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/9f90dee5-e88f-48aa-5c1f-7d3a23786b74>
+  PrefabRemaps:
+    []
+  Name: Charging port
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0212e206-8776-46c4-bd2f-215ece5f4527
+  Mesh: !<reference> 2cb501f9-5c34-45cc-8b2f-5b04f114218d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a24863b0-8300-4298-7193-cd7f38f89874>
+  PrefabRemaps:
+    []
+  Name: Frosted back glass
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 54907957-6a26-4c2a-6ad1-619b87ae1d43
+- !<SceneObject/a6abfbaa-b5e7-4f53-4dba-537dbbf5520a>
+  PrefabRemaps:
+    []
+  Name: Glass bezel
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 18b2ac00-09a0-4d97-5cb5-93741c5da331
+- !<SceneObject/ad45deea-202b-4b4d-6275-908710db10b3>
+  PrefabRemaps:
+    []
+  Name: Handset
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c052b2bb-0026-4337-5f40-f9e41849341e
+  Components:
+    []
+- !<ObjectPrefabAssetData/b2524215-a4f9-4aef-ba77-1a1274570621>
+  Prototype: !<ObjectOwner/4e55ad5a-f72d-4028-9e5e-e0859d4457bc>
+    PackagePath: ""
+    objects:
+      - !<own> ad45deea-202b-4b4d-6275-908710db10b3
+- !<SceneObject/c052b2bb-0026-4337-5f40-f9e41849341e>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 20f1e1af-f46b-443a-4e0f-33ca043291b0
+  Components:
+    []
+- !<SceneObject/d0c0ba21-899f-4a67-595e-5e10784e9e47>
+  PrefabRemaps:
+    []
+  Name: Power key
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> dc29b51e-7259-42de-473c-4a03ac38a618
+- !<RenderMeshVisual/d7699bd5-12c6-4617-719d-2f6fcdfc2b3c>
+  PrefabRemaps:
+    []
+  Name: Volume key
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8cded88e-3540-4618-8ccb-49c57ba3c58d
+  Mesh: !<reference> de540cfc-e463-4560-ac48-e48c6a20a15d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/dc29b51e-7259-42de-473c-4a03ac38a618>
+  PrefabRemaps:
+    []
+  Name: Power key
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8cded88e-3540-4618-8ccb-49c57ba3c58d
+  Mesh: !<reference> 4bc96575-abd0-473b-a593-9d793a6a518c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/dca1e5f1-fed2-4132-7f8a-78cedd208136>
+  PrefabRemaps:
+    []
+  Name: Rear camera glass
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 55ff1c4b-8410-4a0e-7053-7dbdaefb2d23
+- !<SceneObject/ff2e7965-9702-431c-610b-4c0441992326>
+  PrefabRemaps:
+    []
+  Name: Rear camera ring
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 01fa3c9e-72d4-415b-5e96-e33fbf2aafe7
