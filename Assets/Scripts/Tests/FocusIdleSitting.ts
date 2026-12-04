@@ -1,7 +1,7 @@
 import {Scenario} from "Leaf.lspkg/Scenarios/scenario/Scenario"
 import {expect} from "Leaf.lspkg/Utils/common/Expect"
 import {sleep} from "Leaf.lspkg/Utils/common/Utils"
-import {FocusRemindersState, SAMPLE_APP} from "../FocusRemindersState"
+import {FocusRemindersState} from "../FocusRemindersState"
 import {expectLabel, FocusPreviewInteractor, label, objectNamed, visible, waitFor} from "./FocusPreviewInteractor"
 
 @component
@@ -13,10 +13,11 @@ export class FocusIdleSitting extends Scenario {
     state.updateSitting(true, 20)
     state.updateSitting(true, 34.9)
     expect(state.isBreakVisible(), "Standing early resets the full sitting timer").toBe(false)
-    for (let tick = 0; tick <= 20; tick++) state.recordScroll(SAMPLE_APP, 25 + tick / 2)
+    state.openPhone(25)
+    state.updatePhone(35)
     state.updateSitting(true, 35)
-    expect(state.isScrollBreakVisible(), "A simultaneous break keeps priority tasks eligible").toBe(true)
-    state.dismissBreak()
+    expect(state.isPhoneBreakVisible(), "A simultaneous break keeps priority tasks eligible").toBe(true)
+    state.dismissBreak(35)
     state.updateSitting(true, 90)
     expect(state.isBreakVisible(), "Dismissing both triggers clears the shared prompt for this sitting session").toBe(false)
     state.updateSitting(false, 91)

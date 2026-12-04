@@ -14,8 +14,7 @@ export class FocusTaskActionsEta extends Scenario {
     await preview.addDueTask("Review notes", {high: true})
     await preview.addDueTask("Pack bag")
     await preview.pinch("Use Phone")
-    await preview.scrollPhone(10700)
-    await waitFor("first reminder", () => canPinch("Reminder Acknowledge"), 2000)
+    await waitFor("first reminder", () => canPinch("Reminder Acknowledge"), 11500)
 
     const select = async (title: string) => {
       const choices = ["Priority Task 1", "Priority Task 2", "Priority Task 3"]

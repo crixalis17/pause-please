@@ -24,81 +24,53 @@ export interface FocusTask extends TaskDraft {
     snoozedUntil?: number;
 }
 
-interface ScrollSession {
-    elapsed: number;
-    lastInputAt: number;
-    continuous: boolean;
-}
-
-export const SAMPLE_APP = "Sample feed";
 export const MAX_TASK_TITLE_LENGTH = 48;
-// A brief mouse lift between swipes is part of the same scrolling burst.
-const SCROLL_IDLE_SECONDS = 1.25;
 
 const priorityRank: Record<TaskPriority, number> = { Low: 0, Normal: 1, High: 2 };
 
 export class FocusRemindersState {
-    private readonly scrollSessions = new Map<string, ScrollSession>();
     private readonly tasks: FocusTask[] = [];
     private nextTaskId = 1;
-    private scrollBreakVisible = false;
+    private phoneBreakAt: number | null = null;
+    private phoneBreakVisible = false;
     private sittingBreakVisible = false;
     private seatedSince: number | null = null;
     private promptedThisSittingSession = false;
 
     constructor(
-        private scrollThreshold = 10,
-        private carryGap = 30,
+        private phoneThreshold = 10,
         private snoozeSeconds = 5,
         private sittingThreshold = 15,
     ) {}
 
-    readScrollTime(now: number): number {
-        const session = this.scrollSessions.get(SAMPLE_APP);
-        return session && now - session.lastInputAt <= this.carryGap ? session.elapsed : 0;
+    openPhone(now: number): void {
+        this.phoneBreakAt = now + this.phoneThreshold;
     }
 
-    recordScroll(app: string, now: number): boolean {
-        if (this.isBreakVisible()) return false;
-        let session = this.scrollSessions.get(app);
-        if (!session || now - session.lastInputAt > this.carryGap) {
-            session = { elapsed: 0, lastInputAt: now, continuous: false };
-            this.scrollSessions.set(app, session);
+    updatePhone(now: number): void {
+        if (this.phoneBreakAt !== null && now >= this.phoneBreakAt) {
+            this.phoneBreakAt = null;
+            this.phoneBreakVisible = true;
         }
-        const interval = now - session.lastInputAt;
-        if (session.continuous && interval > 0 && interval <= SCROLL_IDLE_SECONDS) {
-            session.elapsed += interval;
-        }
-        session.lastInputAt = now;
-        session.continuous = true;
-        if (session.elapsed >= this.scrollThreshold) {
-            this.scrollSessions.delete(app);
-            this.scrollBreakVisible = true;
-        }
-        return true;
-    }
-
-    endScroll(app: string): void {
-        const session = this.scrollSessions.get(app);
-        if (session) session.continuous = false;
     }
 
     putPhoneAway(): void {
-        this.endScroll(SAMPLE_APP);
-        this.scrollBreakVisible = false;
+        this.phoneBreakAt = null;
+        this.phoneBreakVisible = false;
     }
 
-    dismissBreak(): void {
-        this.scrollBreakVisible = false;
+    dismissBreak(now: number): void {
+        if (this.phoneBreakVisible) this.openPhone(now);
+        this.phoneBreakVisible = false;
         this.sittingBreakVisible = false;
     }
 
     isBreakVisible(): boolean {
-        return this.scrollBreakVisible || this.sittingBreakVisible;
+        return this.phoneBreakVisible || this.sittingBreakVisible;
     }
 
-    isScrollBreakVisible(): boolean {
-        return this.scrollBreakVisible;
+    isPhoneBreakVisible(): boolean {
+        return this.phoneBreakVisible;
     }
 
     updateSitting(seated: boolean, now: number): void {

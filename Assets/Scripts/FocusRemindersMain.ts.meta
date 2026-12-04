@@ -30,10 +30,9 @@
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
     bedroom: false
-    carryGapSeconds: false
     debugColliders: false
     phoneScreen: false
-    scrollThresholdSeconds: false
+    phoneThresholdSeconds: false
     sittingThresholdSeconds: false
     snoozeSeconds: false
     ui: false
@@ -47,9 +46,8 @@
     []
   DefaultScriptInputs:
     - ui: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
-      scrollThresholdSeconds: !<float> 10.000000
+      phoneThresholdSeconds: !<float> 10.000000
       sittingThresholdSeconds: !<float> 15.000000
-      carryGapSeconds: !<float> 30.000000
       snoozeSeconds: !<float> 5.000000
       debugColliders: false
       bedroom: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
@@ -59,9 +57,8 @@
       {}
   InputLines:
     - // @input AssignableType_1 ui
-    - // @input float scrollThresholdSeconds = 10
+    - // @input float phoneThresholdSeconds = 10
     - // @input float sittingThresholdSeconds = 15
-    - // @input float carryGapSeconds = 30
     - // @input float snoozeSeconds = 5
     - // @input bool debugColliders
     - // @input AssignableType_2 bedroom

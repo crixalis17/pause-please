@@ -29,8 +29,7 @@ export class FocusSchedulingPriority extends Scenario {
     expect(visible("Reminder Stack"), "Saving a scheduled task does not pop up a card").toBe(false)
     await preview.pinch("Use Phone")
     expect(visible("Reminder Stack"), "The phone starts with no reminder cards").toBe(false)
-    await preview.scrollPhone(10700)
-    await waitFor("break during scrolling", () => visible("Break Prompt"), 2500)
+    await waitFor("break after using the phone", () => visible("Break Prompt"), 11500)
     expect(visible("Priority Reminders")).toBe(true)
     expect(visible("Task List"), "The full task list stays behind the bell").toBe(false)
     const priorities = ["Priority Task 1", "Priority Task 2", "Priority Task 3"]

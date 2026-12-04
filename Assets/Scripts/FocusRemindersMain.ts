@@ -13,7 +13,6 @@ import {
     dailyOccurrence,
     FocusRemindersState,
     MAX_TASK_TITLE_LENGTH,
-    SAMPLE_APP,
     type DailySchedule,
     type FocusTask,
     type TaskAction,
@@ -47,9 +46,8 @@ const DEFAULT_DEADLINE_INDEX = 1;
 @component
 export class FocusRemindersMain extends BaseScriptComponent {
     @input ui!: FocusRemindersUI;
-    @input scrollThresholdSeconds: number = 10;
+    @input phoneThresholdSeconds: number = 10;
     @input sittingThresholdSeconds: number = 15;
-    @input carryGapSeconds: number = 30;
     @input snoozeSeconds: number = 5;
     @input debugColliders: boolean = false;
     @input bedroom!: FocusBedroom;
@@ -90,18 +88,13 @@ export class FocusRemindersMain extends BaseScriptComponent {
         this.wallOffset = Date.now() / 1000 - getTime();
         const now = this.now();
         this.state = new FocusRemindersState(
-            Math.max(0.1, this.scrollThresholdSeconds),
-            Math.max(0, this.carryGapSeconds),
+            Math.max(0.1, this.phoneThresholdSeconds),
             Math.max(0.1, this.snoozeSeconds),
             Math.max(0.1, this.sittingThresholdSeconds),
         );
         this.ui.onIntent = (intent) => this.handleIntent(intent);
         this.bedroom.blocksMouseLookAt = (point, camera) =>
             !!this.phoneScreen?.capturesDesktopDrag(point) || this.ui.coversDesktopDrag(point, camera);
-        if (this.phoneScreen) {
-            this.phoneScreen.onScrollInput = () => this.state.recordScroll(SAMPLE_APP, this.now());
-            this.phoneScreen.onScrollInterrupted = () => this.state.endScroll(SAMPLE_APP);
-        }
         this.started = true;
         this.paint(now);
         if (this.debugColliders) this.showColliders(this.getSceneObject());
@@ -125,7 +118,8 @@ export class FocusRemindersMain extends BaseScriptComponent {
             case "phone":
                 this.phoneInUse = !this.phoneInUse;
                 this.panel = "closed";
-                if (!this.phoneInUse) this.state.putPhoneAway();
+                if (this.phoneInUse) this.state.openPhone(getTime());
+                else this.state.putPhoneAway();
                 break;
             case "room":
                 this.bedroom.advance();
@@ -134,7 +128,7 @@ export class FocusRemindersMain extends BaseScriptComponent {
                 this.bedroom.walkBack();
                 break;
             case "dismiss-break":
-                this.state.dismissBreak();
+                this.state.dismissBreak(getTime());
                 break;
             case "tasks":
                 this.panel = this.panel === "list" ? "closed" : "list";
@@ -154,7 +148,7 @@ export class FocusRemindersMain extends BaseScriptComponent {
                 this.panel = this.panel === "editor" ? this.editorReturnPanel : "closed";
                 break;
             case "task-action":
-                if (this.phoneInUse && this.panel === "closed" && this.state.isScrollBreakVisible() &&
+                if (this.phoneInUse && this.panel === "closed" && this.state.isPhoneBreakVisible() &&
                     intent.id != null && isTaskAction(intent.value)) {
                     this.state.actOnTask(intent.id, intent.value, now);
                 }
@@ -239,7 +233,6 @@ export class FocusRemindersMain extends BaseScriptComponent {
     }
 
     private paint(now: number): void {
-        this.phoneScreen?.setInputEnabled(this.phoneInUse && this.panel === "closed");
         if (this.didChange("phone-in-use", this.phoneInUse)) {
             this.bedroom.setPhoneVisible(this.phoneInUse);
             this.ui.setPhoneInUse(this.phoneInUse);
@@ -247,14 +240,18 @@ export class FocusRemindersMain extends BaseScriptComponent {
         const navigation = this.bedroom.readNavigation();
         if (this.didChange("navigation", navigation)) this.ui.setNavigation(navigation);
 
-        this.state.updateSitting(this.bedroom.isSeated(), getTime());
+        const elapsed = getTime();
+        this.state.updateSitting(this.bedroom.isSeated(), elapsed);
+        this.state.updatePhone(elapsed);
         const breakVisible = this.state.isBreakVisible();
-        this.phoneScreen?.setPlaybackEnabled(this.phoneInUse && this.panel === "closed" && !breakVisible);
+        const phoneInteractive = this.phoneInUse && this.panel === "closed" && !breakVisible;
+        this.phoneScreen?.setInputEnabled(phoneInteractive);
+        this.phoneScreen?.setPlaybackEnabled(phoneInteractive);
         const bedside = breakVisible && !this.phoneInUse && this.panel === "closed";
         const reminders: ReminderView = {
             breakVisible,
             bedside,
-            tasks: breakVisible && this.state.isScrollBreakVisible()
+            tasks: this.state.isPhoneBreakVisible()
                 ? this.state.readDueTasks(now).map((task) => this.row(task, now))
                 : [],
         };

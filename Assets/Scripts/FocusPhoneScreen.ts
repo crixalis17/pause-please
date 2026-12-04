@@ -19,9 +19,6 @@ export class FocusPhoneScreen extends BaseScriptComponent {
     @input screen!: RenderMeshVisual
     @input camera!: Camera
 
-    public onScrollInput: (() => boolean) | null = null
-    public onScrollInterrupted: (() => void) | null = null
-
     private material: Material
     private audio: AudioComponent
     private player: VideoTextureProvider | null = null
@@ -72,7 +69,6 @@ export class FocusPhoneScreen extends BaseScriptComponent {
         if (!enabled) {
             this.touch = null
             this.startSwipe()
-            this.onScrollInterrupted?.()
         }
     }
 
@@ -156,9 +152,8 @@ export class FocusPhoneScreen extends BaseScriptComponent {
     }
 
     private scroll(delta: number): void {
-        if (!this.inputEnabled || !Number.isFinite(delta) || Math.abs(delta) < 0.0005) return
-        if (this.page === 0 && !this.pageChanged && delta < 0 && this.swipeDistance <= 0) return
-        if (!this.onScrollInput?.() || this.pageChanged) return
+        if (!this.inputEnabled || this.pageChanged || !Number.isFinite(delta) || Math.abs(delta) < 0.0005) return
+        if (this.page === 0 && delta < 0 && this.swipeDistance <= 0) return
         this.swipeDistance += delta
         if (Math.abs(this.swipeDistance) < PAGE_THRESHOLD) return
         this.page += Math.sign(this.swipeDistance)
